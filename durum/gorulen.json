@@ -1701,9 +1701,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-11-29T21:50:49+03:00"
+},
+"1703486": {
+"gorulme": "2026-11-30T08:51:02+03:00",
+"kod": "MEYSU",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-11-30T08:46:53+03:00"
 }
 },
-"guncelleme": "2026-11-29T21:51:04+03:00",
+"guncelleme": "2026-11-30T08:51:02+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
