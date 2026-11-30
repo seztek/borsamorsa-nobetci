@@ -1953,9 +1953,16 @@
 "konu": "Finansal Rapor",
 "tur": "bilanco",
 "yayin": "2026-11-30T22:11:32+03:00"
+},
+"1704023": {
+"gorulme": "2026-11-30T23:21:04+03:00",
+"kod": "GARAN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-11-30T23:12:56+03:00"
 }
 },
-"guncelleme": "2026-11-30T22:21:03+03:00",
+"guncelleme": "2026-11-30T23:21:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
