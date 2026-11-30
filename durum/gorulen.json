@@ -1841,9 +1841,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-11-30T18:32:38+03:00"
+},
+"1703962": {
+"gorulme": "2026-11-30T18:51:03+03:00",
+"kod": "AKFIS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-11-30T18:41:04+03:00"
+},
+"1703965": {
+"gorulme": "2026-11-30T18:51:03+03:00",
+"kod": "KRSTL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-11-30T18:42:12+03:00"
+},
+"1703970": {
+"gorulme": "2026-11-30T18:51:03+03:00",
+"kod": "TSKB",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-11-30T18:45:47+03:00"
 }
 },
-"guncelleme": "2026-11-30T18:41:03+03:00",
+"guncelleme": "2026-11-30T18:51:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
