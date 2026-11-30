@@ -1967,9 +1967,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-11-30T23:30:47+03:00"
+},
+"1704029": {
+"gorulme": "2026-12-01T00:01:04+03:00",
+"kod": "TABGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-01T00:00:58+03:00"
 }
 },
-"guncelleme": "2026-11-30T23:31:08+03:00",
+"guncelleme": "2026-12-01T00:01:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
