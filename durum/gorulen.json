@@ -1764,9 +1764,51 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-11-30T16:44:30+03:00"
+},
+"1703894": {
+"gorulme": "2026-11-30T18:21:03+03:00",
+"kod": "MERCN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-11-30T18:11:12+03:00"
+},
+"1703900": {
+"gorulme": "2026-11-30T18:21:03+03:00",
+"kod": "BASGZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-11-30T18:13:05+03:00"
+},
+"1703907": {
+"gorulme": "2026-11-30T18:21:03+03:00",
+"kod": "BNTAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-11-30T18:14:19+03:00"
+},
+"1703909": {
+"gorulme": "2026-11-30T18:21:03+03:00",
+"kod": "EUREN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-11-30T18:14:31+03:00"
+},
+"1703915": {
+"gorulme": "2026-11-30T18:21:03+03:00",
+"kod": "LMKDC",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-11-30T18:15:54+03:00"
+},
+"1703925": {
+"gorulme": "2026-11-30T18:21:03+03:00",
+"kod": "CITAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-11-30T18:18:32+03:00"
 }
 },
-"guncelleme": "2026-11-30T16:51:03+03:00",
+"guncelleme": "2026-11-30T18:21:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
