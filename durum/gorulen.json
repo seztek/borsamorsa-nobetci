@@ -1757,9 +1757,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-11-30T16:28:22+03:00"
+},
+"1703788": {
+"gorulme": "2026-11-30T16:51:03+03:00",
+"kod": "SMART",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-11-30T16:44:30+03:00"
 }
 },
-"guncelleme": "2026-11-30T16:31:04+03:00",
+"guncelleme": "2026-11-30T16:51:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
