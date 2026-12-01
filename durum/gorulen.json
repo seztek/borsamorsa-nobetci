@@ -2121,9 +2121,16 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-12-01T20:30:13+03:00"
+},
+"1704888": {
+"gorulme": "2026-12-01T20:41:04+03:00",
+"kod": "GARAN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-01T20:31:36+03:00"
 }
 },
-"guncelleme": "2026-12-01T20:31:04+03:00",
+"guncelleme": "2026-12-01T20:41:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
