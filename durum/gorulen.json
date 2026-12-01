@@ -2079,9 +2079,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-01T18:54:14+03:00"
+},
+"1704855": {
+"gorulme": "2026-12-01T19:11:06+03:00",
+"kod": "TABGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-01T19:01:13+03:00"
+},
+"1704857": {
+"gorulme": "2026-12-01T19:11:06+03:00",
+"kod": "AKFIS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-01T19:03:11+03:00"
+},
+"1704873": {
+"gorulme": "2026-12-01T19:11:06+03:00",
+"kod": "ISVEA",
+"konu": "Sermaye Artırımından Elde Edilecek - Edilen Fonun Kullanımına İlişkin Rapor",
+"tur": "sermaye",
+"yayin": "2026-12-01T19:08:39+03:00"
 }
 },
-"guncelleme": "2026-12-01T19:01:05+03:00",
+"guncelleme": "2026-12-01T19:11:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
