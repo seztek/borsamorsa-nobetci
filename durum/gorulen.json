@@ -2037,9 +2037,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-01T18:24:52+03:00"
+},
+"1704837": {
+"gorulme": "2026-12-01T18:41:04+03:00",
+"kod": "KRSTL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-01T18:31:11+03:00"
+},
+"1704842": {
+"gorulme": "2026-12-01T18:41:04+03:00",
+"kod": "QUICK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-01T18:39:57+03:00"
 }
 },
-"guncelleme": "2026-12-01T18:31:05+03:00",
+"guncelleme": "2026-12-01T18:41:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
