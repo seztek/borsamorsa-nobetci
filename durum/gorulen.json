@@ -2114,9 +2114,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-01T19:56:17+03:00"
+},
+"1704887": {
+"gorulme": "2026-12-01T20:31:04+03:00",
+"kod": "ZGYO",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-01T20:30:13+03:00"
 }
 },
-"guncelleme": "2026-12-01T20:01:04+03:00",
+"guncelleme": "2026-12-01T20:31:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
