@@ -2065,9 +2065,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-01T18:48:17+03:00"
+},
+"1704851": {
+"gorulme": "2026-12-01T19:01:05+03:00",
+"kod": "PCILT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-01T18:51:37+03:00"
+},
+"1704853": {
+"gorulme": "2026-12-01T19:01:05+03:00",
+"kod": "GLYHO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-01T18:54:14+03:00"
 }
 },
-"guncelleme": "2026-12-01T18:51:03+03:00",
+"guncelleme": "2026-12-01T19:01:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
