@@ -1988,9 +1988,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-01T09:26:08+03:00"
+},
+"1704079": {
+"gorulme": "2026-12-01T09:41:03+03:00",
+"kod": "ORGE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-01T09:39:01+03:00"
 }
 },
-"guncelleme": "2026-12-01T09:31:03+03:00",
+"guncelleme": "2026-12-01T09:41:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
