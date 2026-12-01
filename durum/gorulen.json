@@ -2023,9 +2023,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-01T18:20:24+03:00"
+},
+"1704829": {
+"gorulme": "2026-12-01T18:31:05+03:00",
+"kod": "RNPOL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-01T18:23:04+03:00"
+},
+"1704832": {
+"gorulme": "2026-12-01T18:31:05+03:00",
+"kod": "TUKAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-01T18:24:52+03:00"
 }
 },
-"guncelleme": "2026-12-01T18:21:05+03:00",
+"guncelleme": "2026-12-01T18:31:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
