@@ -2051,9 +2051,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-01T18:39:57+03:00"
+},
+"1704846": {
+"gorulme": "2026-12-01T18:51:03+03:00",
+"kod": "NETCD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-01T18:47:19+03:00"
+},
+"1704848": {
+"gorulme": "2026-12-01T18:51:03+03:00",
+"kod": "ULUUN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-01T18:48:17+03:00"
 }
 },
-"guncelleme": "2026-12-01T18:41:04+03:00",
+"guncelleme": "2026-12-01T18:51:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
