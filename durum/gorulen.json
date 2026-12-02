@@ -2345,9 +2345,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-02T19:30:36+03:00"
+},
+"1705675": {
+"gorulme": "2026-12-02T19:41:04+03:00",
+"kod": "DOFER",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T19:34:27+03:00"
+},
+"1705676": {
+"gorulme": "2026-12-02T19:41:04+03:00",
+"kod": "DAGI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T19:36:50+03:00"
+},
+"1705677": {
+"gorulme": "2026-12-02T19:41:04+03:00",
+"kod": "NETCD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T19:40:51+03:00"
 }
 },
-"guncelleme": "2026-12-02T19:31:05+03:00",
+"guncelleme": "2026-12-02T19:41:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
