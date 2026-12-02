@@ -2289,9 +2289,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-02T18:37:26+03:00"
+},
+"1705653": {
+"gorulme": "2026-12-02T18:51:10+03:00",
+"kod": "GSDHO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T18:49:57+03:00"
 }
 },
-"guncelleme": "2026-12-02T18:41:06+03:00",
+"guncelleme": "2026-12-02T18:51:10+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
