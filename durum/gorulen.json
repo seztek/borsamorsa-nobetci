@@ -2198,9 +2198,37 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-02T18:10:22+03:00"
+},
+"1705594": {
+"gorulme": "2026-12-02T18:21:05+03:00",
+"kod": "HKTM",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-02T18:11:13+03:00"
+},
+"1705596": {
+"gorulme": "2026-12-02T18:21:05+03:00",
+"kod": "MERCN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T18:12:01+03:00"
+},
+"1705601": {
+"gorulme": "2026-12-02T18:21:05+03:00",
+"kod": "GRTHO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T18:18:51+03:00"
+},
+"1705605": {
+"gorulme": "2026-12-02T18:21:05+03:00",
+"kod": "BLUME",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T18:20:50+03:00"
 }
 },
-"guncelleme": "2026-12-02T18:11:05+03:00",
+"guncelleme": "2026-12-02T18:21:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
