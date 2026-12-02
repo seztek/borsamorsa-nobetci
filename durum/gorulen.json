@@ -2401,9 +2401,16 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-12-02T20:40:14+03:00"
+},
+"1705725": {
+"gorulme": "2026-12-02T22:01:09+03:00",
+"kod": "EKOS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T21:57:38+03:00"
 }
 },
-"guncelleme": "2026-12-02T20:41:04+03:00",
+"guncelleme": "2026-12-02T22:01:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
