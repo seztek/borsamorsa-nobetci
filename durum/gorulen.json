@@ -2436,9 +2436,16 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-12-02T23:36:33+03:00"
+},
+"1705733": {
+"gorulme": "2026-12-02T23:51:06+03:00",
+"kod": "SARAE",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-02T23:42:52+03:00"
 }
 },
-"guncelleme": "2026-12-02T23:41:04+03:00",
+"guncelleme": "2026-12-02T23:51:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
