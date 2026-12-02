@@ -2317,9 +2317,37 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-02T19:06:51+03:00"
+},
+"1705667": {
+"gorulme": "2026-12-02T19:31:05+03:00",
+"kod": "PCILT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T19:21:37+03:00"
+},
+"1705668": {
+"gorulme": "2026-12-02T19:31:05+03:00",
+"kod": "ULUUN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T19:22:38+03:00"
+},
+"1705670": {
+"gorulme": "2026-12-02T19:31:05+03:00",
+"kod": "GARAN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T19:29:14+03:00"
+},
+"1705671": {
+"gorulme": "2026-12-02T19:31:05+03:00",
+"kod": "SOKE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T19:30:36+03:00"
 }
 },
-"guncelleme": "2026-12-02T19:11:04+03:00",
+"guncelleme": "2026-12-02T19:31:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
