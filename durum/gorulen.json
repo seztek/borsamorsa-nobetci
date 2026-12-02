@@ -2226,9 +2226,51 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-02T18:20:50+03:00"
+},
+"1705614": {
+"gorulme": "2026-12-02T18:31:05+03:00",
+"kod": "TUKAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T18:21:43+03:00"
+},
+"1705618": {
+"gorulme": "2026-12-02T18:31:05+03:00",
+"kod": "PSDTC",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-02T18:22:36+03:00"
+},
+"1705625": {
+"gorulme": "2026-12-02T18:31:05+03:00",
+"kod": "GEDIK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T18:25:56+03:00"
+},
+"1705629": {
+"gorulme": "2026-12-02T18:31:05+03:00",
+"kod": "ATATP",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T18:28:56+03:00"
+},
+"1705630": {
+"gorulme": "2026-12-02T18:31:05+03:00",
+"kod": "AHGAZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T18:30:09+03:00"
+},
+"1705631": {
+"gorulme": "2026-12-02T18:31:05+03:00",
+"kod": "ENERY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T18:30:43+03:00"
 }
 },
-"guncelleme": "2026-12-02T18:21:05+03:00",
+"guncelleme": "2026-12-02T18:31:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
