@@ -2387,9 +2387,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-02T20:18:34+03:00"
+},
+"1705720": {
+"gorulme": "2026-12-02T20:41:04+03:00",
+"kod": "TABGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T20:31:33+03:00"
+},
+"1705722": {
+"gorulme": "2026-12-02T20:41:04+03:00",
+"kod": "OYAKC",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-02T20:40:14+03:00"
 }
 },
-"guncelleme": "2026-12-02T20:21:03+03:00",
+"guncelleme": "2026-12-02T20:41:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
