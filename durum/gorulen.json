@@ -2163,9 +2163,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-02T09:18:38+03:00"
+},
+"1704923": {
+"gorulme": "2026-12-02T09:31:04+03:00",
+"kod": "BETAE",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-02T09:25:25+03:00"
 }
 },
-"guncelleme": "2026-12-02T09:21:03+03:00",
+"guncelleme": "2026-12-02T09:31:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
