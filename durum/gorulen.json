@@ -2268,9 +2268,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-02T18:30:43+03:00"
+},
+"1705632": {
+"gorulme": "2026-12-02T18:41:06+03:00",
+"kod": "GLYHO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T18:31:48+03:00"
+},
+"1705645": {
+"gorulme": "2026-12-02T18:41:06+03:00",
+"kod": "ORGE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T18:37:25+03:00"
+},
+"1705646": {
+"gorulme": "2026-12-02T18:41:06+03:00",
+"kod": "AKFIS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-02T18:37:26+03:00"
 }
 },
-"guncelleme": "2026-12-02T18:31:05+03:00",
+"guncelleme": "2026-12-02T18:41:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
