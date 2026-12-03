@@ -2464,9 +2464,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-03T08:49:53+03:00"
+},
+"1705746": {
+"gorulme": "2026-12-03T09:11:03+03:00",
+"kod": "TEZOL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-03T09:04:21+03:00"
 }
 },
-"guncelleme": "2026-12-03T08:51:06+03:00",
+"guncelleme": "2026-12-03T09:11:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
