@@ -2478,9 +2478,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-03T09:14:54+03:00"
+},
+"1705768": {
+"gorulme": "2026-12-03T09:51:05+03:00",
+"kod": "ORGE",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-03T09:48:11+03:00"
 }
 },
-"guncelleme": "2026-12-03T09:21:05+03:00",
+"guncelleme": "2026-12-03T09:51:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
