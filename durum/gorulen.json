@@ -2513,9 +2513,16 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-03T14:10:35+03:00"
+},
+"1706149": {
+"gorulme": "2026-12-03T16:51:04+03:00",
+"kod": "LINK",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-03T16:49:52+03:00"
 }
 },
-"guncelleme": "2026-12-03T14:11:04+03:00",
+"guncelleme": "2026-12-03T16:51:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
