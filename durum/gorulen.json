@@ -2618,9 +2618,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-03T18:33:04+03:00"
+},
+"1706296": {
+"gorulme": "2026-12-03T18:51:04+03:00",
+"kod": "TTKOM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-03T18:45:34+03:00"
+},
+"1706297": {
+"gorulme": "2026-12-03T18:51:04+03:00",
+"kod": "PCILT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-03T18:49:42+03:00"
+},
+"1706298": {
+"gorulme": "2026-12-03T18:51:04+03:00",
+"kod": "METEN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-03T18:49:46+03:00"
 }
 },
-"guncelleme": "2026-12-03T18:41:05+03:00",
+"guncelleme": "2026-12-03T18:51:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
