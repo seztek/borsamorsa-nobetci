@@ -2520,9 +2520,16 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-12-03T16:49:52+03:00"
+},
+"1706185": {
+"gorulme": "2026-12-03T17:41:04+03:00",
+"kod": "HKTM",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-03T17:31:06+03:00"
 }
 },
-"guncelleme": "2026-12-03T16:51:04+03:00",
+"guncelleme": "2026-12-03T17:41:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
