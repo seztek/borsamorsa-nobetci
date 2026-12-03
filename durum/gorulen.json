@@ -2492,9 +2492,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-03T11:08:29+03:00"
+},
+"1705877": {
+"gorulme": "2026-12-03T11:31:04+03:00",
+"kod": "ALBRK",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-03T11:25:26+03:00"
 }
 },
-"guncelleme": "2026-12-03T11:11:13+03:00",
+"guncelleme": "2026-12-03T11:31:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
