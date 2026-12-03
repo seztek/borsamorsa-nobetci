@@ -2695,9 +2695,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-03T19:25:46+03:00"
+},
+"1706402": {
+"gorulme": "2026-12-03T19:41:03+03:00",
+"kod": "AAGYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-03T19:36:00+03:00"
 }
 },
-"guncelleme": "2026-12-03T19:31:04+03:00",
+"guncelleme": "2026-12-03T19:41:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
