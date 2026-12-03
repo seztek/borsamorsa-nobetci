@@ -2639,9 +2639,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-03T18:49:46+03:00"
+},
+"1706301": {
+"gorulme": "2026-12-03T19:01:13+03:00",
+"kod": "BOBET",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-03T18:53:50+03:00"
+},
+"1706303": {
+"gorulme": "2026-12-03T19:01:13+03:00",
+"kod": "GUBRF",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-03T18:55:30+03:00"
+},
+"1706304": {
+"gorulme": "2026-12-03T19:01:13+03:00",
+"kod": "EGEGY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-03T18:56:29+03:00"
 }
 },
-"guncelleme": "2026-12-03T18:51:04+03:00",
+"guncelleme": "2026-12-03T19:01:13+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
