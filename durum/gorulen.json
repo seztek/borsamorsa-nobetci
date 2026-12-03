@@ -2737,9 +2737,23 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-12-03T22:29:29+03:00"
+},
+"1706441": {
+"gorulme": "2026-12-03T23:51:04+03:00",
+"kod": "ULUUN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-03T23:44:47+03:00"
+},
+"1706442": {
+"gorulme": "2026-12-03T23:51:04+03:00",
+"kod": "SARAE",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-03T23:47:30+03:00"
 }
 },
-"guncelleme": "2026-12-03T22:31:12+03:00",
+"guncelleme": "2026-12-03T23:51:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
