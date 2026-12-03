@@ -2730,9 +2730,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-03T21:59:29+03:00"
+},
+"1706437": {
+"gorulme": "2026-12-03T22:31:12+03:00",
+"kod": "BORLS",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-03T22:29:29+03:00"
 }
 },
-"guncelleme": "2026-12-03T22:01:06+03:00",
+"guncelleme": "2026-12-03T22:31:12+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
