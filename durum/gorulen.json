@@ -2457,9 +2457,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-03T08:23:43+03:00"
+},
+"1705737": {
+"gorulme": "2026-12-03T08:51:06+03:00",
+"kod": "RNPOL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-03T08:49:53+03:00"
 }
 },
-"guncelleme": "2026-12-03T08:31:04+03:00",
+"guncelleme": "2026-12-03T08:51:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
