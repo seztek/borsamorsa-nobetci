@@ -2450,9 +2450,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-03T07:56:51+03:00"
+},
+"1705735": {
+"gorulme": "2026-12-03T08:31:04+03:00",
+"kod": "QUAGR",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-03T08:23:43+03:00"
 }
 },
-"guncelleme": "2026-12-03T08:01:04+03:00",
+"guncelleme": "2026-12-03T08:31:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
