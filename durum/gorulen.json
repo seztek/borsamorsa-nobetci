@@ -2849,9 +2849,23 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-04T16:04:06+03:00"
+},
+"1706934": {
+"gorulme": "2026-12-04T18:11:04+03:00",
+"kod": "ALBTN",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-04T18:02:25+03:00"
+},
+"1706939": {
+"gorulme": "2026-12-04T18:11:04+03:00",
+"kod": "BASGZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T18:10:21+03:00"
 }
 },
-"guncelleme": "2026-12-04T16:11:03+03:00",
+"guncelleme": "2026-12-04T18:11:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
