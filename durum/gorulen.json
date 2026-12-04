@@ -2989,9 +2989,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-04T18:42:25+03:00"
+},
+"1707014": {
+"gorulme": "2026-12-04T19:01:05+03:00",
+"kod": "DOFRB",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T18:55:23+03:00"
+},
+"1707016": {
+"gorulme": "2026-12-04T19:01:05+03:00",
+"kod": "GARAN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T18:58:05+03:00"
+},
+"1707017": {
+"gorulme": "2026-12-04T19:01:05+03:00",
+"kod": "DAGI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T19:00:30+03:00"
 }
 },
-"guncelleme": "2026-12-04T18:51:03+03:00",
+"guncelleme": "2026-12-04T19:01:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
