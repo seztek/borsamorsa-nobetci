@@ -3080,9 +3080,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-04T20:50:42+03:00"
+},
+"1707032": {
+"gorulme": "2026-12-04T21:11:06+03:00",
+"kod": "METEN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T21:09:45+03:00"
+},
+"1707033": {
+"gorulme": "2026-12-04T21:11:06+03:00",
+"kod": "AKHAN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T21:09:54+03:00"
 }
 },
-"guncelleme": "2026-12-04T20:51:04+03:00",
+"guncelleme": "2026-12-04T21:11:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
