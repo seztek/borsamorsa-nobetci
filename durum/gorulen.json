@@ -3010,9 +3010,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-04T19:00:30+03:00"
+},
+"1707020": {
+"gorulme": "2026-12-04T19:11:03+03:00",
+"kod": "BETAE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T19:08:05+03:00"
+},
+"1707021": {
+"gorulme": "2026-12-04T19:11:03+03:00",
+"kod": "AAGYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T19:08:12+03:00"
 }
 },
-"guncelleme": "2026-12-04T19:01:05+03:00",
+"guncelleme": "2026-12-04T19:11:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
