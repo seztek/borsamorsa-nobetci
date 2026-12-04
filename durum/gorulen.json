@@ -2772,9 +2772,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-04T08:40:20+03:00"
+},
+"1706468": {
+"gorulme": "2026-12-04T09:51:03+03:00",
+"kod": "OBASE",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-04T09:44:53+03:00"
 }
 },
-"guncelleme": "2026-12-04T08:41:04+03:00",
+"guncelleme": "2026-12-04T09:51:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
