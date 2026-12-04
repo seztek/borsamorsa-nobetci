@@ -3066,9 +3066,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-04T20:16:56+03:00"
+},
+"1707030": {
+"gorulme": "2026-12-04T20:51:04+03:00",
+"kod": "EKIM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T20:43:41+03:00"
+},
+"1707031": {
+"gorulme": "2026-12-04T20:51:04+03:00",
+"kod": "TUKAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T20:50:42+03:00"
 }
 },
-"guncelleme": "2026-12-04T20:21:03+03:00",
+"guncelleme": "2026-12-04T20:51:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
