@@ -2807,9 +2807,16 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-04T12:30:15+03:00"
+},
+"1706636": {
+"gorulme": "2026-12-04T12:41:02+03:00",
+"kod": "VKING",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-04T12:35:47+03:00"
 }
 },
-"guncelleme": "2026-12-04T12:31:06+03:00",
+"guncelleme": "2026-12-04T12:41:02+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
