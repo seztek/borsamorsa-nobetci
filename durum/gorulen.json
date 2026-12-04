@@ -2751,9 +2751,23 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-03T23:47:30+03:00"
+},
+"1706444": {
+"gorulme": "2026-12-04T08:01:05+03:00",
+"kod": "SUNTK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T07:55:18+03:00"
+},
+"1706445": {
+"gorulme": "2026-12-04T08:01:05+03:00",
+"kod": "AZTEK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T07:58:49+03:00"
 }
 },
-"guncelleme": "2026-12-03T23:51:04+03:00",
+"guncelleme": "2026-12-04T08:01:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
