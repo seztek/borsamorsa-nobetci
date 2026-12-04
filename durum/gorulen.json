@@ -2968,9 +2968,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-04T18:30:54+03:00"
+},
+"1706983": {
+"gorulme": "2026-12-04T18:41:03+03:00",
+"kod": "SANFM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T18:34:44+03:00"
+},
+"1706985": {
+"gorulme": "2026-12-04T18:41:03+03:00",
+"kod": "ETILR",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-04T18:36:00+03:00"
 }
 },
-"guncelleme": "2026-12-04T18:31:07+03:00",
+"guncelleme": "2026-12-04T18:41:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
