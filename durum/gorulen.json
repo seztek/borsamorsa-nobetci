@@ -2786,9 +2786,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-04T09:56:59+03:00"
+},
+"1706494": {
+"gorulme": "2026-12-04T10:11:03+03:00",
+"kod": "SDTTR",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-04T10:09:58+03:00"
 }
 },
-"guncelleme": "2026-12-04T10:01:02+03:00",
+"guncelleme": "2026-12-04T10:11:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
