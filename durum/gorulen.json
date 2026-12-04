@@ -2828,9 +2828,16 @@
 "konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-04T14:58:55+03:00"
+},
+"1706777": {
+"gorulme": "2026-12-04T15:31:03+03:00",
+"kod": "HKTM",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-04T15:23:44+03:00"
 }
 },
-"guncelleme": "2026-12-04T15:01:02+03:00",
+"guncelleme": "2026-12-04T15:31:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
