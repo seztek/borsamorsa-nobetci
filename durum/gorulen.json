@@ -2814,9 +2814,16 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-04T12:35:47+03:00"
+},
+"1706661": {
+"gorulme": "2026-12-04T13:41:03+03:00",
+"kod": "BUCIM",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-04T13:35:18+03:00"
 }
 },
-"guncelleme": "2026-12-04T12:41:02+03:00",
+"guncelleme": "2026-12-04T13:41:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
