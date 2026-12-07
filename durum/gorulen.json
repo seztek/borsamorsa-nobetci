@@ -3318,9 +3318,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-07T18:45:23+03:00"
+},
+"1708051": {
+"gorulme": "2026-12-07T19:01:11+03:00",
+"kod": "LYDYE",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-07T18:51:28+03:00"
+},
+"1708052": {
+"gorulme": "2026-12-07T19:01:11+03:00",
+"kod": "OFSYM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-07T18:51:35+03:00"
 }
 },
-"guncelleme": "2026-12-07T18:51:03+03:00",
+"guncelleme": "2026-12-07T19:01:11+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
