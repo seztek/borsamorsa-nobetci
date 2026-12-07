@@ -3157,9 +3157,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-07T07:54:31+03:00"
+},
+"1707071": {
+"gorulme": "2026-12-07T08:51:03+03:00",
+"kod": "TCKRC",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-07T08:48:29+03:00"
 }
 },
-"guncelleme": "2026-12-07T08:01:02+03:00",
+"guncelleme": "2026-12-07T08:51:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
