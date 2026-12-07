@@ -3171,9 +3171,16 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-07T09:27:50+03:00"
+},
+"1707099": {
+"gorulme": "2026-12-07T09:41:02+03:00",
+"kod": "ARDYZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-07T09:34:21+03:00"
 }
 },
-"guncelleme": "2026-12-07T09:31:08+03:00",
+"guncelleme": "2026-12-07T09:41:02+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
