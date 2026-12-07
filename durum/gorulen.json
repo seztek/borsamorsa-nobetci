@@ -3192,9 +3192,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-07T11:54:04+03:00"
+},
+"1707384": {
+"gorulme": "2026-12-07T13:41:03+03:00",
+"kod": "TURGG",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-07T13:35:54+03:00"
+},
+"1707385": {
+"gorulme": "2026-12-07T13:41:03+03:00",
+"kod": "TURGG",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-07T13:36:07+03:00"
 }
 },
-"guncelleme": "2026-12-07T12:01:06+03:00",
+"guncelleme": "2026-12-07T13:41:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
