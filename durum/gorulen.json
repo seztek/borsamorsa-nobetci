@@ -3353,9 +3353,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-07T19:12:25+03:00"
+},
+"1708070": {
+"gorulme": "2026-12-07T19:31:07+03:00",
+"kod": "TEKTU",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-07T19:28:11+03:00"
 }
 },
-"guncelleme": "2026-12-07T19:21:04+03:00",
+"guncelleme": "2026-12-07T19:31:07+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
