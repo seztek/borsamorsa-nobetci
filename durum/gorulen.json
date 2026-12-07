@@ -3360,9 +3360,23 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-12-07T19:28:11+03:00"
+},
+"1708072": {
+"gorulme": "2026-12-07T19:41:04+03:00",
+"kod": "TTKOM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-07T19:31:22+03:00"
+},
+"1708073": {
+"gorulme": "2026-12-07T19:41:04+03:00",
+"kod": "PGSUS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-07T19:32:10+03:00"
 }
 },
-"guncelleme": "2026-12-07T19:31:07+03:00",
+"guncelleme": "2026-12-07T19:41:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
