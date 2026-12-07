@@ -3381,9 +3381,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-07T19:42:36+03:00"
+},
+"1708076": {
+"gorulme": "2026-12-07T20:01:12+03:00",
+"kod": "AAGYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-07T19:52:10+03:00"
+},
+"1708077": {
+"gorulme": "2026-12-07T20:01:12+03:00",
+"kod": "ULUUN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-07T19:57:25+03:00"
 }
 },
-"guncelleme": "2026-12-07T19:51:03+03:00",
+"guncelleme": "2026-12-07T20:01:12+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
