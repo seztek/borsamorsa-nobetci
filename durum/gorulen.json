@@ -3213,9 +3213,16 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-07T14:57:45+03:00"
+},
+"1707791": {
+"gorulme": "2026-12-07T17:11:04+03:00",
+"kod": "ISGYO",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-07T17:10:39+03:00"
 }
 },
-"guncelleme": "2026-12-07T15:01:03+03:00",
+"guncelleme": "2026-12-07T17:11:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
