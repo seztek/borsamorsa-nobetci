@@ -3332,9 +3332,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-07T18:51:35+03:00"
+},
+"1708056": {
+"gorulme": "2026-12-07T19:11:05+03:00",
+"kod": "DOFER",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-07T19:04:56+03:00"
+},
+"1708061": {
+"gorulme": "2026-12-07T19:11:05+03:00",
+"kod": "ATATP",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-07T19:08:14+03:00"
 }
 },
-"guncelleme": "2026-12-07T19:01:11+03:00",
+"guncelleme": "2026-12-07T19:11:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
