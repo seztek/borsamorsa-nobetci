@@ -3500,9 +3500,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-08T09:16:53+03:00"
+},
+"1708129": {
+"gorulme": "2026-12-08T09:31:07+03:00",
+"kod": "ONCSM",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-08T09:21:49+03:00"
+},
+"1708131": {
+"gorulme": "2026-12-08T09:31:07+03:00",
+"kod": "MEYSU",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T09:29:40+03:00"
 }
 },
-"guncelleme": "2026-12-08T09:21:04+03:00",
+"guncelleme": "2026-12-08T09:31:07+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
