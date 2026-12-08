@@ -3563,9 +3563,44 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-08T17:57:58+03:00"
+},
+"1708845": {
+"gorulme": "2026-12-08T18:11:03+03:00",
+"kod": "ATATP",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:02:41+03:00"
+},
+"1708857": {
+"gorulme": "2026-12-08T18:11:03+03:00",
+"kod": "BNTAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:10:12+03:00"
+},
+"1708858": {
+"gorulme": "2026-12-08T18:11:03+03:00",
+"kod": "BLUME",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:10:32+03:00"
+},
+"1708859": {
+"gorulme": "2026-12-08T18:11:03+03:00",
+"kod": "BASGZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:10:36+03:00"
+},
+"1708861": {
+"gorulme": "2026-12-08T18:11:03+03:00",
+"kod": "BETAE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:10:57+03:00"
 }
 },
-"guncelleme": "2026-12-08T18:01:05+03:00",
+"guncelleme": "2026-12-08T18:11:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
