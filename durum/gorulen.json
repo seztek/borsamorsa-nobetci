@@ -3458,9 +3458,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-08T07:53:31+03:00"
+},
+"1708103": {
+"gorulme": "2026-12-08T08:31:04+03:00",
+"kod": "TNZTP",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T08:27:43+03:00"
 }
 },
-"guncelleme": "2026-12-08T08:01:04+03:00",
+"guncelleme": "2026-12-08T08:31:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
