@@ -3689,9 +3689,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-08T18:30:21+03:00"
+},
+"1708910": {
+"gorulme": "2026-12-08T18:41:03+03:00",
+"kod": "RNPOL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:39:27+03:00"
+},
+"1708911": {
+"gorulme": "2026-12-08T18:41:03+03:00",
+"kod": "AYES",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:40:06+03:00"
 }
 },
-"guncelleme": "2026-12-08T18:31:03+03:00",
+"guncelleme": "2026-12-08T18:41:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
