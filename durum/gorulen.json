@@ -3878,9 +3878,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-08T21:15:55+03:00"
+},
+"1708979": {
+"gorulme": "2026-12-08T22:31:12+03:00",
+"kod": "DAGI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T22:25:33+03:00"
 }
 },
-"guncelleme": "2026-12-08T21:21:03+03:00",
+"guncelleme": "2026-12-08T22:31:12+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
