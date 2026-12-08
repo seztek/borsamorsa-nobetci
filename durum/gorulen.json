@@ -3738,9 +3738,37 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-08T18:48:07+03:00"
+},
+"1708920": {
+"gorulme": "2026-12-08T19:01:04+03:00",
+"kod": "HLGYO",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-08T18:51:20+03:00"
+},
+"1708923": {
+"gorulme": "2026-12-08T19:01:04+03:00",
+"kod": "BORSK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:57:00+03:00"
+},
+"1708924": {
+"gorulme": "2026-12-08T19:01:04+03:00",
+"kod": "GRSEL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:57:35+03:00"
+},
+"1708925": {
+"gorulme": "2026-12-08T19:01:04+03:00",
+"kod": "GARAN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:59:04+03:00"
 }
 },
-"guncelleme": "2026-12-08T18:51:03+03:00",
+"guncelleme": "2026-12-08T19:01:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
