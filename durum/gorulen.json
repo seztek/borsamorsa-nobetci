@@ -3619,9 +3619,58 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-08T18:16:31+03:00"
+},
+"1708875": {
+"gorulme": "2026-12-08T18:24:51+03:00",
+"kod": "PRKME",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:21:15+03:00"
+},
+"1708876": {
+"gorulme": "2026-12-08T18:24:51+03:00",
+"kod": "CITAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:21:27+03:00"
+},
+"1708878": {
+"gorulme": "2026-12-08T18:24:51+03:00",
+"kod": "ARSAN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:21:52+03:00"
+},
+"1708879": {
+"gorulme": "2026-12-08T18:24:51+03:00",
+"kod": "GEDIK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:22:39+03:00"
+},
+"1708880": {
+"gorulme": "2026-12-08T18:24:51+03:00",
+"kod": "LMKDC",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:22:44+03:00"
+},
+"1708881": {
+"gorulme": "2026-12-08T18:24:51+03:00",
+"kod": "KPEKS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:22:52+03:00"
+},
+"1708882": {
+"gorulme": "2026-12-08T18:24:51+03:00",
+"kod": "DOFER",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:23:33+03:00"
 }
 },
-"guncelleme": "2026-12-08T18:21:05+03:00",
+"guncelleme": "2026-12-08T18:24:51+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
