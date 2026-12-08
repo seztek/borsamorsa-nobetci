@@ -3815,9 +3815,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-08T19:23:44+03:00"
+},
+"1708954": {
+"gorulme": "2026-12-08T19:41:04+03:00",
+"kod": "TURSG",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T19:35:22+03:00"
+},
+"1708956": {
+"gorulme": "2026-12-08T19:41:04+03:00",
+"kod": "HEKTS",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-08T19:40:09+03:00"
 }
 },
-"guncelleme": "2026-12-08T19:31:03+03:00",
+"guncelleme": "2026-12-08T19:41:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
