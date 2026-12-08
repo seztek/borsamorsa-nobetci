@@ -3486,9 +3486,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-08T09:10:24+03:00"
+},
+"1708126": {
+"gorulme": "2026-12-08T09:21:04+03:00",
+"kod": "GUBRF",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T09:15:43+03:00"
+},
+"1708127": {
+"gorulme": "2026-12-08T09:21:04+03:00",
+"kod": "ARDYZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T09:16:53+03:00"
 }
 },
-"guncelleme": "2026-12-08T09:11:03+03:00",
+"guncelleme": "2026-12-08T09:21:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
