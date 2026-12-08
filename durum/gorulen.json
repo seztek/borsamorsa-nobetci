@@ -3703,9 +3703,44 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-08T18:40:06+03:00"
+},
+"1708913": {
+"gorulme": "2026-12-08T18:51:03+03:00",
+"kod": "SANFM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:42:30+03:00"
+},
+"1708916": {
+"gorulme": "2026-12-08T18:51:03+03:00",
+"kod": "AKFIS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:45:33+03:00"
+},
+"1708917": {
+"gorulme": "2026-12-08T18:51:03+03:00",
+"kod": "UNLU",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:45:35+03:00"
+},
+"1708918": {
+"gorulme": "2026-12-08T18:51:03+03:00",
+"kod": "GRSEL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:45:45+03:00"
+},
+"1708919": {
+"gorulme": "2026-12-08T18:51:03+03:00",
+"kod": "TTKOM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T18:48:07+03:00"
 }
 },
-"guncelleme": "2026-12-08T18:41:03+03:00",
+"guncelleme": "2026-12-08T18:51:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
