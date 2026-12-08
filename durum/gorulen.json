@@ -3864,9 +3864,16 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-12-08T20:34:30+03:00"
+},
+"1708972": {
+"gorulme": "2026-12-08T21:01:04+03:00",
+"kod": "METEN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T20:59:15+03:00"
 }
 },
-"guncelleme": "2026-12-08T20:41:03+03:00",
+"guncelleme": "2026-12-08T21:01:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
