@@ -3556,9 +3556,16 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-08T14:10:24+03:00"
+},
+"1708837": {
+"gorulme": "2026-12-08T18:01:05+03:00",
+"kod": "TABGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T17:57:58+03:00"
 }
 },
-"guncelleme": "2026-12-08T14:11:08+03:00",
+"guncelleme": "2026-12-08T18:01:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
