@@ -3521,9 +3521,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-08T09:31:39+03:00"
+},
+"1708156": {
+"gorulme": "2026-12-08T09:51:03+03:00",
+"kod": "DGATE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-08T09:44:01+03:00"
 }
 },
-"guncelleme": "2026-12-08T09:41:04+03:00",
+"guncelleme": "2026-12-08T09:51:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
