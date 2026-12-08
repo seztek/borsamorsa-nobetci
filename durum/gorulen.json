@@ -3885,9 +3885,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-08T22:25:33+03:00"
+},
+"1708980": {
+"gorulme": "2026-12-09T01:41:02+03:00",
+"kod": "SARAE",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-09T01:35:19+03:00"
 }
 },
-"guncelleme": "2026-12-08T22:31:12+03:00",
+"guncelleme": "2026-12-09T01:41:02+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
