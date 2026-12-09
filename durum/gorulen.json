@@ -4053,9 +4053,37 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-09T18:36:06+03:00"
+},
+"1709529": {
+"gorulme": "2026-12-09T18:51:04+03:00",
+"kod": "JANTS",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-09T18:41:12+03:00"
+},
+"1709533": {
+"gorulme": "2026-12-09T18:51:04+03:00",
+"kod": "ATATP",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-09T18:41:55+03:00"
+},
+"1709534": {
+"gorulme": "2026-12-09T18:51:04+03:00",
+"kod": "MTRKS",
+"konu": "Finansal Rapor",
+"tur": "bilanco",
+"yayin": "2026-12-09T18:42:36+03:00"
+},
+"1709538": {
+"gorulme": "2026-12-09T18:51:04+03:00",
+"kod": "METEN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-09T18:46:38+03:00"
 }
 },
-"guncelleme": "2026-12-09T18:41:05+03:00",
+"guncelleme": "2026-12-09T18:51:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
