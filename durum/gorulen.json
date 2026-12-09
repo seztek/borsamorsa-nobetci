@@ -4165,9 +4165,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-09T21:01:04+03:00"
+},
+"1709595": {
+"gorulme": "2026-12-09T21:51:04+03:00",
+"kod": "AAGYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-09T21:41:05+03:00"
+},
+"1709596": {
+"gorulme": "2026-12-09T21:51:04+03:00",
+"kod": "DENGE",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-09T21:45:52+03:00"
 }
 },
-"guncelleme": "2026-12-09T21:01:10+03:00",
+"guncelleme": "2026-12-09T21:51:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
