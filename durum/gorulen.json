@@ -4109,9 +4109,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-09T19:10:55+03:00"
+},
+"1709559": {
+"gorulme": "2026-12-09T19:21:05+03:00",
+"kod": "DAGI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-09T19:11:15+03:00"
+},
+"1709560": {
+"gorulme": "2026-12-09T19:21:05+03:00",
+"kod": "TURSG",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-09T19:11:23+03:00"
+},
+"1709561": {
+"gorulme": "2026-12-09T19:21:05+03:00",
+"kod": "BORSK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-09T19:15:05+03:00"
 }
 },
-"guncelleme": "2026-12-09T19:11:11+03:00",
+"guncelleme": "2026-12-09T19:21:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
