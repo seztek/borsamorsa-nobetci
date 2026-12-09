@@ -4046,9 +4046,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-09T18:30:24+03:00"
+},
+"1709527": {
+"gorulme": "2026-12-09T18:41:05+03:00",
+"kod": "ULUUN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-09T18:36:06+03:00"
 }
 },
-"guncelleme": "2026-12-09T18:31:04+03:00",
+"guncelleme": "2026-12-09T18:41:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
