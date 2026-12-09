@@ -4151,9 +4151,23 @@
 "konu": "Finansal Rapor",
 "tur": "bilanco",
 "yayin": "2026-12-09T20:24:50+03:00"
+},
+"1709590": {
+"gorulme": "2026-12-09T21:01:10+03:00",
+"kod": "MERKO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-09T20:52:34+03:00"
+},
+"1709592": {
+"gorulme": "2026-12-09T21:01:10+03:00",
+"kod": "EKIM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-09T21:01:04+03:00"
 }
 },
-"guncelleme": "2026-12-09T20:31:04+03:00",
+"guncelleme": "2026-12-09T21:01:10+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
