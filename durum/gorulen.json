@@ -3913,9 +3913,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-09T09:15:23+03:00"
+},
+"1709314": {
+"gorulme": "2026-12-09T15:41:03+03:00",
+"kod": "BMSTL",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-09T15:32:28+03:00"
 }
 },
-"guncelleme": "2026-12-09T09:21:03+03:00",
+"guncelleme": "2026-12-09T15:41:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
