@@ -4186,9 +4186,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-09T21:52:48+03:00"
+},
+"1709604": {
+"gorulme": "2026-12-10T01:31:04+03:00",
+"kod": "GLYHO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-10T01:26:21+03:00"
 }
 },
-"guncelleme": "2026-12-09T22:01:06+03:00",
+"guncelleme": "2026-12-10T01:31:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
