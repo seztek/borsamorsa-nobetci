@@ -4144,9 +4144,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-09T19:55:14+03:00"
+},
+"1709587": {
+"gorulme": "2026-12-09T20:31:04+03:00",
+"kod": "ALVES",
+"konu": "Finansal Rapor",
+"tur": "bilanco",
+"yayin": "2026-12-09T20:24:50+03:00"
 }
 },
-"guncelleme": "2026-12-09T20:01:04+03:00",
+"guncelleme": "2026-12-09T20:31:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
