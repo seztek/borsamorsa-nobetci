@@ -3899,9 +3899,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-09T08:38:24+03:00"
+},
+"1709002": {
+"gorulme": "2026-12-09T09:01:03+03:00",
+"kod": "OZYSR",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-09T08:54:19+03:00"
 }
 },
-"guncelleme": "2026-12-09T08:41:07+03:00",
+"guncelleme": "2026-12-09T09:01:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
