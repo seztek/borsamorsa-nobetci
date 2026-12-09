@@ -3934,9 +3934,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-09T16:09:42+03:00"
+},
+"1709469": {
+"gorulme": "2026-12-09T17:51:04+03:00",
+"kod": "TABGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-09T17:42:31+03:00"
 }
 },
-"guncelleme": "2026-12-09T16:11:04+03:00",
+"guncelleme": "2026-12-09T17:51:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
