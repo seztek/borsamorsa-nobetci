@@ -3920,9 +3920,23 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-09T15:32:28+03:00"
+},
+"1709339": {
+"gorulme": "2026-12-09T16:11:04+03:00",
+"kod": "MEKAG",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-09T16:01:12+03:00"
+},
+"1709347": {
+"gorulme": "2026-12-09T16:11:04+03:00",
+"kod": "FONET",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-09T16:09:42+03:00"
 }
 },
-"guncelleme": "2026-12-09T15:41:03+03:00",
+"guncelleme": "2026-12-09T16:11:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
