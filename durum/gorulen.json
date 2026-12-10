@@ -4403,9 +4403,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-10T18:59:54+03:00"
+},
+"1710160": {
+"gorulme": "2026-12-10T19:21:05+03:00",
+"kod": "MAVI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-10T19:16:07+03:00"
 }
 },
-"guncelleme": "2026-12-10T19:01:11+03:00",
+"guncelleme": "2026-12-10T19:21:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
