@@ -4361,9 +4361,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-10T18:36:41+03:00"
+},
+"1710148": {
+"gorulme": "2026-12-10T18:51:08+03:00",
+"kod": "PCILT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-10T18:45:59+03:00"
 }
 },
-"guncelleme": "2026-12-10T18:41:03+03:00",
+"guncelleme": "2026-12-10T18:51:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
