@@ -4424,9 +4424,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-10T19:30:39+03:00"
+},
+"1710179": {
+"gorulme": "2026-12-10T20:11:03+03:00",
+"kod": "EKIM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-10T20:04:20+03:00"
+},
+"1710180": {
+"gorulme": "2026-12-10T20:11:03+03:00",
+"kod": "EKDMR",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-10T20:05:27+03:00"
 }
 },
-"guncelleme": "2026-12-10T19:31:05+03:00",
+"guncelleme": "2026-12-10T20:11:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
