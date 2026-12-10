@@ -4235,9 +4235,16 @@
 "konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-10T11:33:37+03:00"
+},
+"1709770": {
+"gorulme": "2026-12-10T13:11:05+03:00",
+"kod": "BAHKM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-10T13:06:56+03:00"
 }
 },
-"guncelleme": "2026-12-10T11:41:03+03:00",
+"guncelleme": "2026-12-10T13:11:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
