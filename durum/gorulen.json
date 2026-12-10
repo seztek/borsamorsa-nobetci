@@ -4473,9 +4473,16 @@
 "konu": "Sermaye Artırımından Elde Edilecek - Edilen Fonun Kullanımına İlişkin Rapor",
 "tur": "sermaye",
 "yayin": "2026-12-10T21:30:23+03:00"
+},
+"1710197": {
+"gorulme": "2026-12-10T21:41:07+03:00",
+"kod": "DAGI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-10T21:41:08+03:00"
 }
 },
-"guncelleme": "2026-12-10T21:31:05+03:00",
+"guncelleme": "2026-12-10T21:41:07+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
