@@ -4340,9 +4340,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-10T18:30:18+03:00"
+},
+"1710140": {
+"gorulme": "2026-12-10T18:41:03+03:00",
+"kod": "BESTE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-10T18:31:54+03:00"
+},
+"1710141": {
+"gorulme": "2026-12-10T18:41:03+03:00",
+"kod": "RNPOL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-10T18:32:38+03:00"
+},
+"1710143": {
+"gorulme": "2026-12-10T18:41:03+03:00",
+"kod": "BAHKM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-10T18:36:41+03:00"
 }
 },
-"guncelleme": "2026-12-10T18:31:35+03:00",
+"guncelleme": "2026-12-10T18:41:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
