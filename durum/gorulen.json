@@ -4487,9 +4487,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-10T22:11:21+03:00"
+},
+"1710201": {
+"gorulme": "2026-12-11T08:01:06+03:00",
+"kod": "SUNTK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T07:53:16+03:00"
 }
 },
-"guncelleme": "2026-12-10T22:21:03+03:00",
+"guncelleme": "2026-12-11T08:01:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
