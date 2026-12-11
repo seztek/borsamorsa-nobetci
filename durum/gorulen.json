@@ -4557,9 +4557,58 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-11T17:50:10+03:00"
+},
+"1710652": {
+"gorulme": "2026-12-11T18:21:09+03:00",
+"kod": "OYLUM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:11:10+03:00"
+},
+"1710653": {
+"gorulme": "2026-12-11T18:21:09+03:00",
+"kod": "OFSYM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:11:24+03:00"
+},
+"1710655": {
+"gorulme": "2026-12-11T18:21:09+03:00",
+"kod": "BASGZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:13:12+03:00"
+},
+"1710658": {
+"gorulme": "2026-12-11T18:21:09+03:00",
+"kod": "UNLU",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:16:49+03:00"
+},
+"1710659": {
+"gorulme": "2026-12-11T18:21:09+03:00",
+"kod": "KONKA",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:16:59+03:00"
+},
+"1710661": {
+"gorulme": "2026-12-11T18:21:09+03:00",
+"kod": "LMKDC",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:17:57+03:00"
+},
+"1710665": {
+"gorulme": "2026-12-11T18:21:09+03:00",
+"kod": "RNPOL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:19:58+03:00"
 }
 },
-"guncelleme": "2026-12-11T17:51:03+03:00",
+"guncelleme": "2026-12-11T18:21:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
