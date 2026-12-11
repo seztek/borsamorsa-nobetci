@@ -4781,9 +4781,16 @@
 "konu": "Sermaye Artırımından Elde Edilecek - Edilen Fonun Kullanımına İlişkin Rapor",
 "tur": "sermaye",
 "yayin": "2026-12-11T20:28:20+03:00"
+},
+"1710721": {
+"gorulme": "2026-12-11T20:41:10+03:00",
+"kod": "EKIM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T20:37:22+03:00"
 }
 },
-"guncelleme": "2026-12-11T20:31:04+03:00",
+"guncelleme": "2026-12-11T20:41:10+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
