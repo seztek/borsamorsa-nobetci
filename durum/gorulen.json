@@ -4704,9 +4704,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-11T18:50:13+03:00"
+},
+"1710699": {
+"gorulme": "2026-12-11T19:01:03+03:00",
+"kod": "GLYHO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:56:36+03:00"
+},
+"1710700": {
+"gorulme": "2026-12-11T19:01:03+03:00",
+"kod": "TTKOM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:59:05+03:00"
+},
+"1710701": {
+"gorulme": "2026-12-11T19:01:03+03:00",
+"kod": "TKNSA",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-11T19:00:32+03:00"
 }
 },
-"guncelleme": "2026-12-11T18:51:04+03:00",
+"guncelleme": "2026-12-11T19:01:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
