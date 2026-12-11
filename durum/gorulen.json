@@ -4760,9 +4760,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-11T20:04:05+03:00"
+},
+"1710716": {
+"gorulme": "2026-12-11T20:31:04+03:00",
+"kod": "METEN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T20:24:25+03:00"
+},
+"1710718": {
+"gorulme": "2026-12-11T20:31:04+03:00",
+"kod": "GENTS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T20:27:23+03:00"
+},
+"1710719": {
+"gorulme": "2026-12-11T20:31:04+03:00",
+"kod": "ALTNY",
+"konu": "Sermaye Artırımından Elde Edilecek - Edilen Fonun Kullanımına İlişkin Rapor",
+"tur": "sermaye",
+"yayin": "2026-12-11T20:28:20+03:00"
 }
 },
-"guncelleme": "2026-12-11T20:11:03+03:00",
+"guncelleme": "2026-12-11T20:31:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
