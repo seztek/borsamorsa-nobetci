@@ -4536,9 +4536,16 @@
 "konu": "Sermaye Artırımından Elde Edilecek - Edilen Fonun Kullanımına İlişkin Rapor",
 "tur": "sermaye",
 "yayin": "2026-12-11T15:18:47+03:00"
+},
+"1710516": {
+"gorulme": "2026-12-11T16:11:03+03:00",
+"kod": "TSPOR",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-11T16:09:06+03:00"
 }
 },
-"guncelleme": "2026-12-11T15:21:04+03:00",
+"guncelleme": "2026-12-11T16:11:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
