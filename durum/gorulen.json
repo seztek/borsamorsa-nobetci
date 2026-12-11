@@ -4606,9 +4606,44 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-11T18:19:58+03:00"
+},
+"1710667": {
+"gorulme": "2026-12-11T18:31:05+03:00",
+"kod": "ARSAN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:22:51+03:00"
+},
+"1710672": {
+"gorulme": "2026-12-11T18:31:05+03:00",
+"kod": "ULUFA",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:27:02+03:00"
+},
+"1710676": {
+"gorulme": "2026-12-11T18:31:05+03:00",
+"kod": "KPEKS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:29:25+03:00"
+},
+"1710677": {
+"gorulme": "2026-12-11T18:31:05+03:00",
+"kod": "ENERY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:30:18+03:00"
+},
+"1710678": {
+"gorulme": "2026-12-11T18:31:05+03:00",
+"kod": "AHGAZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T18:30:39+03:00"
 }
 },
-"guncelleme": "2026-12-11T18:21:09+03:00",
+"guncelleme": "2026-12-11T18:31:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
