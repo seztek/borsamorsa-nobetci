@@ -4501,9 +4501,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-11T08:35:20+03:00"
+},
+"1710204": {
+"gorulme": "2026-12-11T08:51:04+03:00",
+"kod": "DGATE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T08:41:32+03:00"
 }
 },
-"guncelleme": "2026-12-11T08:41:03+03:00",
+"guncelleme": "2026-12-11T08:51:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
