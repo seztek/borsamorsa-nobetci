@@ -4550,9 +4550,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-11T16:30:26+03:00"
+},
+"1710635": {
+"gorulme": "2026-12-11T17:51:03+03:00",
+"kod": "HUNER",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-11T17:50:10+03:00"
 }
 },
-"guncelleme": "2026-12-11T16:31:04+03:00",
+"guncelleme": "2026-12-11T17:51:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
