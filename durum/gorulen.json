@@ -4795,9 +4795,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-11T21:35:58+03:00"
+},
+"1710755": {
+"gorulme": "2026-12-13T18:11:03+03:00",
+"kod": "ICUGS",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-13T18:01:52+03:00"
 }
 },
-"guncelleme": "2026-12-11T21:41:02+03:00",
+"guncelleme": "2026-12-13T18:11:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
