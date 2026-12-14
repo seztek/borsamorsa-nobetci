@@ -4935,9 +4935,44 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-14T18:38:37+03:00"
+},
+"1711338": {
+"gorulme": "2026-12-14T18:51:03+03:00",
+"kod": "FORTE",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-14T18:42:54+03:00"
+},
+"1711339": {
+"gorulme": "2026-12-14T18:51:03+03:00",
+"kod": "KRVGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-14T18:43:00+03:00"
+},
+"1711340": {
+"gorulme": "2026-12-14T18:51:03+03:00",
+"kod": "PCILT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-14T18:44:01+03:00"
+},
+"1711343": {
+"gorulme": "2026-12-14T18:51:03+03:00",
+"kod": "GRSEL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-14T18:46:13+03:00"
+},
+"1711344": {
+"gorulme": "2026-12-14T18:51:03+03:00",
+"kod": "AKFIS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-14T18:50:49+03:00"
 }
 },
-"guncelleme": "2026-12-14T18:41:03+03:00",
+"guncelleme": "2026-12-14T18:51:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
