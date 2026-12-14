@@ -4858,9 +4858,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-14T09:58:43+03:00"
+},
+"1711107": {
+"gorulme": "2026-12-14T15:21:03+03:00",
+"kod": "BETAE",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-14T15:20:38+03:00"
 }
 },
-"guncelleme": "2026-12-14T10:01:04+03:00",
+"guncelleme": "2026-12-14T15:21:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
