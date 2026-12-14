@@ -4816,9 +4816,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-14T08:59:26+03:00"
+},
+"1710779": {
+"gorulme": "2026-12-14T09:11:03+03:00",
+"kod": "ARDYZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-14T09:01:32+03:00"
 }
 },
-"guncelleme": "2026-12-14T09:01:03+03:00",
+"guncelleme": "2026-12-14T09:11:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
