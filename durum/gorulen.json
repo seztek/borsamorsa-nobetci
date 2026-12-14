@@ -4900,9 +4900,37 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-14T18:20:24+03:00"
+},
+"1711317": {
+"gorulme": "2026-12-14T18:31:04+03:00",
+"kod": "BAHKM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-14T18:21:55+03:00"
+},
+"1711326": {
+"gorulme": "2026-12-14T18:31:04+03:00",
+"kod": "KZGYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-14T18:27:07+03:00"
+},
+"1711329": {
+"gorulme": "2026-12-14T18:31:04+03:00",
+"kod": "AHGAZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-14T18:30:36+03:00"
+},
+"1711330": {
+"gorulme": "2026-12-14T18:31:04+03:00",
+"kod": "ENERY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-14T18:30:50+03:00"
 }
 },
-"guncelleme": "2026-12-14T18:21:04+03:00",
+"guncelleme": "2026-12-14T18:31:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
