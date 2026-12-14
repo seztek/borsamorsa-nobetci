@@ -4844,9 +4844,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-14T09:21:12+03:00"
+},
+"1710790": {
+"gorulme": "2026-12-14T10:01:04+03:00",
+"kod": "JANTS",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-14T09:55:33+03:00"
+},
+"1710792": {
+"gorulme": "2026-12-14T10:01:04+03:00",
+"kod": "KBORU",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-14T09:58:43+03:00"
 }
 },
-"guncelleme": "2026-12-14T09:31:08+03:00",
+"guncelleme": "2026-12-14T10:01:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
