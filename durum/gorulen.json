@@ -5103,9 +5103,16 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-12-15T15:54:11+03:00"
+},
+"1711871": {
+"gorulme": "2026-12-15T17:11:12+03:00",
+"kod": "SELEC",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-15T17:06:19+03:00"
 }
 },
-"guncelleme": "2026-12-15T16:01:08+03:00",
+"guncelleme": "2026-12-15T17:11:12+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
