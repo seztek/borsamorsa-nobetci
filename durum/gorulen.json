@@ -5222,9 +5222,23 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-15T18:35:58+03:00"
+},
+"1712001": {
+"gorulme": "2026-12-15T18:51:04+03:00",
+"kod": "AAGYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-15T18:42:29+03:00"
+},
+"1712004": {
+"gorulme": "2026-12-15T18:51:04+03:00",
+"kod": "BORSK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-15T18:47:31+03:00"
 }
 },
-"guncelleme": "2026-12-15T18:41:03+03:00",
+"guncelleme": "2026-12-15T18:51:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
