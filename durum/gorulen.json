@@ -5075,9 +5075,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-15T09:37:02+03:00"
+},
+"1711634": {
+"gorulme": "2026-12-15T12:51:04+03:00",
+"kod": "BLUME",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-15T12:44:10+03:00"
 }
 },
-"guncelleme": "2026-12-15T09:41:03+03:00",
+"guncelleme": "2026-12-15T12:51:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
