@@ -5082,9 +5082,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-15T12:44:10+03:00"
+},
+"1711647": {
+"gorulme": "2026-12-15T13:21:03+03:00",
+"kod": "ZEDUR",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-15T13:12:11+03:00"
 }
 },
-"guncelleme": "2026-12-15T12:51:04+03:00",
+"guncelleme": "2026-12-15T13:21:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
