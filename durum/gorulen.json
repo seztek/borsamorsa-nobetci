@@ -5159,9 +5159,51 @@
 "konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-15T18:20:24+03:00"
+},
+"1711971": {
+"gorulme": "2026-12-15T18:31:03+03:00",
+"kod": "RNPOL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-15T18:21:12+03:00"
+},
+"1711974": {
+"gorulme": "2026-12-15T18:31:03+03:00",
+"kod": "AKFIS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-15T18:21:53+03:00"
+},
+"1711988": {
+"gorulme": "2026-12-15T18:31:03+03:00",
+"kod": "DAGI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-15T18:23:16+03:00"
+},
+"1711992": {
+"gorulme": "2026-12-15T18:31:03+03:00",
+"kod": "KZGYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-15T18:26:36+03:00"
+},
+"1711993": {
+"gorulme": "2026-12-15T18:31:03+03:00",
+"kod": "OZGYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-15T18:26:54+03:00"
+},
+"1711994": {
+"gorulme": "2026-12-15T18:31:03+03:00",
+"kod": "PCILT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-15T18:27:13+03:00"
 }
 },
-"guncelleme": "2026-12-15T18:21:10+03:00",
+"guncelleme": "2026-12-15T18:31:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
