@@ -5278,9 +5278,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-15T20:17:17+03:00"
+},
+"1712026": {
+"gorulme": "2026-12-15T20:31:04+03:00",
+"kod": "DOFRB",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-15T20:23:08+03:00"
 }
 },
-"guncelleme": "2026-12-15T20:21:05+03:00",
+"guncelleme": "2026-12-15T20:31:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
