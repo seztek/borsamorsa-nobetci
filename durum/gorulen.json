@@ -5054,9 +5054,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-15T08:58:00+03:00"
+},
+"1711422": {
+"gorulme": "2026-12-15T09:11:02+03:00",
+"kod": "BLUME",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-15T09:08:55+03:00"
 }
 },
-"guncelleme": "2026-12-15T09:01:03+03:00",
+"guncelleme": "2026-12-15T09:11:02+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
