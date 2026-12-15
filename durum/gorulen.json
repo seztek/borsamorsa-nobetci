@@ -5068,9 +5068,16 @@
 "konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-15T09:23:37+03:00"
+},
+"1711433": {
+"gorulme": "2026-12-15T09:41:03+03:00",
+"kod": "FORTE",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-15T09:37:02+03:00"
 }
 },
-"guncelleme": "2026-12-15T09:31:03+03:00",
+"guncelleme": "2026-12-15T09:41:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
