@@ -5474,9 +5474,37 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-16T18:17:52+03:00"
+},
+"1712682": {
+"gorulme": "2026-12-16T18:31:04+03:00",
+"kod": "GWIND",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-16T18:22:48+03:00"
+},
+"1712694": {
+"gorulme": "2026-12-16T18:31:04+03:00",
+"kod": "AHGAZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-16T18:30:22+03:00"
+},
+"1712695": {
+"gorulme": "2026-12-16T18:31:04+03:00",
+"kod": "DAGI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-16T18:30:43+03:00"
+},
+"1712696": {
+"gorulme": "2026-12-16T18:31:04+03:00",
+"kod": "ENERY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-16T18:31:03+03:00"
 }
 },
-"guncelleme": "2026-12-16T18:21:03+03:00",
+"guncelleme": "2026-12-16T18:31:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
