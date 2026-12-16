@@ -5523,9 +5523,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-16T18:46:26+03:00"
+},
+"1712776": {
+"gorulme": "2026-12-16T19:01:11+03:00",
+"kod": "GARAN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-16T18:54:23+03:00"
 }
 },
-"guncelleme": "2026-12-16T18:51:04+03:00",
+"guncelleme": "2026-12-16T19:01:11+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
