@@ -5432,9 +5432,51 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-16T18:10:35+03:00"
+},
+"1712659": {
+"gorulme": "2026-12-16T18:21:03+03:00",
+"kod": "AKFIS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-16T18:12:21+03:00"
+},
+"1712660": {
+"gorulme": "2026-12-16T18:21:03+03:00",
+"kod": "YYLGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-16T18:12:29+03:00"
+},
+"1712677": {
+"gorulme": "2026-12-16T18:21:03+03:00",
+"kod": "KOCMT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-16T18:17:06+03:00"
+},
+"1712678": {
+"gorulme": "2026-12-16T18:21:03+03:00",
+"kod": "TUKAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-16T18:17:27+03:00"
+},
+"1712679": {
+"gorulme": "2026-12-16T18:21:03+03:00",
+"kod": "RNPOL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-16T18:17:39+03:00"
+},
+"1712680": {
+"gorulme": "2026-12-16T18:21:03+03:00",
+"kod": "SEGYO",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-16T18:17:52+03:00"
 }
 },
-"guncelleme": "2026-12-16T18:11:03+03:00",
+"guncelleme": "2026-12-16T18:21:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
