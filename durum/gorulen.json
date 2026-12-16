@@ -5397,9 +5397,16 @@
 "konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-16T17:37:22+03:00"
+},
+"1712602": {
+"gorulme": "2026-12-16T17:51:04+03:00",
+"kod": "BJKAS",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-16T17:46:10+03:00"
 }
 },
-"guncelleme": "2026-12-16T17:41:04+03:00",
+"guncelleme": "2026-12-16T17:51:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
