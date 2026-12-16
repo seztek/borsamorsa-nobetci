@@ -5635,9 +5635,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-16T22:58:04+03:00"
+},
+"1712836": {
+"gorulme": "2026-12-16T23:41:03+03:00",
+"kod": "METEN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-16T23:36:29+03:00"
 }
 },
-"guncelleme": "2026-12-16T23:01:08+03:00",
+"guncelleme": "2026-12-16T23:41:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
