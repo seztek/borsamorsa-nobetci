@@ -5313,9 +5313,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-15T23:07:36+03:00"
+},
+"1712040": {
+"gorulme": "2026-12-16T06:31:04+03:00",
+"kod": "ATATP",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-16T06:23:03+03:00"
 }
 },
-"guncelleme": "2026-12-15T23:11:05+03:00",
+"guncelleme": "2026-12-16T06:31:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
