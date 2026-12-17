@@ -5838,9 +5838,30 @@
 "konu": "Sermaye Artırımından Elde Edilecek - Edilen Fonun Kullanımına İlişkin Rapor",
 "tur": "sermaye",
 "yayin": "2026-12-17T18:49:14+03:00"
+},
+"1713390": {
+"gorulme": "2026-12-17T19:01:09+03:00",
+"kod": "JANTS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-17T18:53:17+03:00"
+},
+"1713392": {
+"gorulme": "2026-12-17T19:01:09+03:00",
+"kod": "DOFER",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-17T18:58:14+03:00"
+},
+"1713393": {
+"gorulme": "2026-12-17T19:01:09+03:00",
+"kod": "PCILT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-17T18:59:35+03:00"
 }
 },
-"guncelleme": "2026-12-17T18:51:04+03:00",
+"guncelleme": "2026-12-17T19:01:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
