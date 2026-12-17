@@ -5817,9 +5817,30 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-12-17T18:38:22+03:00"
+},
+"1713384": {
+"gorulme": "2026-12-17T18:51:04+03:00",
+"kod": "KZGYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-17T18:45:35+03:00"
+},
+"1713386": {
+"gorulme": "2026-12-17T18:51:04+03:00",
+"kod": "ATATP",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-17T18:48:46+03:00"
+},
+"1713387": {
+"gorulme": "2026-12-17T18:51:04+03:00",
+"kod": "IMASM",
+"konu": "Sermaye Artırımından Elde Edilecek - Edilen Fonun Kullanımına İlişkin Rapor",
+"tur": "sermaye",
+"yayin": "2026-12-17T18:49:14+03:00"
 }
 },
-"guncelleme": "2026-12-17T18:41:03+03:00",
+"guncelleme": "2026-12-17T18:51:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
