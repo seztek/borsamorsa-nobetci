@@ -5866,9 +5866,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-17T19:02:24+03:00"
+},
+"1713399": {
+"gorulme": "2026-12-17T19:21:04+03:00",
+"kod": "MCARD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-17T19:12:48+03:00"
+},
+"1713400": {
+"gorulme": "2026-12-17T19:21:04+03:00",
+"kod": "GARAN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-17T19:15:23+03:00"
+},
+"1713401": {
+"gorulme": "2026-12-17T19:21:04+03:00",
+"kod": "ORGE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-17T19:17:13+03:00"
 }
 },
-"guncelleme": "2026-12-17T19:11:03+03:00",
+"guncelleme": "2026-12-17T19:21:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
