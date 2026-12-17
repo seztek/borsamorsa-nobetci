@@ -5670,9 +5670,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-17T09:00:44+03:00"
+},
+"1712844": {
+"gorulme": "2026-12-17T09:11:08+03:00",
+"kod": "SMRTG",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-17T09:01:58+03:00"
 }
 },
-"guncelleme": "2026-12-17T09:01:09+03:00",
+"guncelleme": "2026-12-17T09:11:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
