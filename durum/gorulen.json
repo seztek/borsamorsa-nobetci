@@ -5726,9 +5726,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-17T18:10:12+03:00"
+},
+"1713344": {
+"gorulme": "2026-12-17T18:21:04+03:00",
+"kod": "OBASE",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-17T18:14:26+03:00"
+},
+"1713349": {
+"gorulme": "2026-12-17T18:21:04+03:00",
+"kod": "BAHKM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-17T18:15:48+03:00"
+},
+"1713350": {
+"gorulme": "2026-12-17T18:21:04+03:00",
+"kod": "AKFIS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-17T18:15:53+03:00"
 }
 },
-"guncelleme": "2026-12-17T18:11:04+03:00",
+"guncelleme": "2026-12-17T18:21:04+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
