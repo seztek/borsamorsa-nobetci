@@ -5901,9 +5901,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-17T19:30:08+03:00"
+},
+"1713407": {
+"gorulme": "2026-12-17T19:41:03+03:00",
+"kod": "MERKO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-17T19:36:53+03:00"
 }
 },
-"guncelleme": "2026-12-17T19:31:09+03:00",
+"guncelleme": "2026-12-17T19:41:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
