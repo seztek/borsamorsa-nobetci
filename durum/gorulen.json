@@ -5796,9 +5796,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-17T18:30:22+03:00"
+},
+"1713376": {
+"gorulme": "2026-12-17T18:41:03+03:00",
+"kod": "ENERY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-17T18:31:14+03:00"
+},
+"1713381": {
+"gorulme": "2026-12-17T18:41:03+03:00",
+"kod": "KPEKS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-17T18:36:54+03:00"
+},
+"1713382": {
+"gorulme": "2026-12-17T18:41:03+03:00",
+"kod": "GWIND",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-17T18:38:22+03:00"
 }
 },
-"guncelleme": "2026-12-17T18:31:03+03:00",
+"guncelleme": "2026-12-17T18:41:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
