@@ -5691,9 +5691,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-17T09:34:22+03:00"
+},
+"1712963": {
+"gorulme": "2026-12-17T10:42:17+03:00",
+"kod": "CEMAS",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-17T10:36:53+03:00"
 }
 },
-"guncelleme": "2026-12-17T09:41:02+03:00",
+"guncelleme": "2026-12-17T10:42:17+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
