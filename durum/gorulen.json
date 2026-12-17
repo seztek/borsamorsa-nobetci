@@ -5663,9 +5663,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-17T08:40:28+03:00"
+},
+"1712843": {
+"gorulme": "2026-12-17T09:01:09+03:00",
+"kod": "YEOTK",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-17T09:00:44+03:00"
 }
 },
-"guncelleme": "2026-12-17T08:41:03+03:00",
+"guncelleme": "2026-12-17T09:01:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
