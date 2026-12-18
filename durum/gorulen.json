@@ -6041,9 +6041,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-18T18:20:35+03:00"
+},
+"1713858": {
+"gorulme": "2026-12-18T18:31:08+03:00",
+"kod": "MAVI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T18:21:24+03:00"
+},
+"1713860": {
+"gorulme": "2026-12-18T18:31:08+03:00",
+"kod": "ZERGY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T18:24:34+03:00"
+},
+"1713863": {
+"gorulme": "2026-12-18T18:31:08+03:00",
+"kod": "ULUFA",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T18:26:53+03:00"
 }
 },
-"guncelleme": "2026-12-18T18:21:09+03:00",
+"guncelleme": "2026-12-18T18:31:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
