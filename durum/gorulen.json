@@ -5943,9 +5943,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-17T23:19:07+03:00"
+},
+"1713419": {
+"gorulme": "2026-12-18T08:31:22+03:00",
+"kod": "FORTE",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-18T08:30:02+03:00"
 }
 },
-"guncelleme": "2026-12-17T23:21:03+03:00",
+"guncelleme": "2026-12-18T08:31:22+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
