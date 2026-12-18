@@ -5985,9 +5985,65 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-18T18:10:45+03:00"
+},
+"1713838": {
+"gorulme": "2026-12-18T18:21:09+03:00",
+"kod": "TKNKA",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T18:11:29+03:00"
+},
+"1713841": {
+"gorulme": "2026-12-18T18:21:09+03:00",
+"kod": "KOCMT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T18:12:37+03:00"
+},
+"1713842": {
+"gorulme": "2026-12-18T18:21:09+03:00",
+"kod": "BESTE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T18:13:12+03:00"
+},
+"1713845": {
+"gorulme": "2026-12-18T18:21:09+03:00",
+"kod": "SANKO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T18:16:12+03:00"
+},
+"1713850": {
+"gorulme": "2026-12-18T18:21:09+03:00",
+"kod": "TUKAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T18:16:58+03:00"
+},
+"1713852": {
+"gorulme": "2026-12-18T18:21:09+03:00",
+"kod": "BAHKM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T18:17:51+03:00"
+},
+"1713856": {
+"gorulme": "2026-12-18T18:21:09+03:00",
+"kod": "ALBTN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T18:20:11+03:00"
+},
+"1713857": {
+"gorulme": "2026-12-18T18:21:09+03:00",
+"kod": "ARMGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T18:20:35+03:00"
 }
 },
-"guncelleme": "2026-12-18T18:11:08+03:00",
+"guncelleme": "2026-12-18T18:21:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
