@@ -6188,9 +6188,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-18T20:50:09+03:00"
+},
+"1713947": {
+"gorulme": "2026-12-18T22:21:06+03:00",
+"kod": "GENTS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T22:20:06+03:00"
 }
 },
-"guncelleme": "2026-12-18T20:51:22+03:00",
+"guncelleme": "2026-12-18T22:21:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
