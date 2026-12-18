@@ -6132,9 +6132,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-18T18:49:48+03:00"
+},
+"1713891": {
+"gorulme": "2026-12-18T19:01:03+03:00",
+"kod": "GARAN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T18:54:19+03:00"
+},
+"1713892": {
+"gorulme": "2026-12-18T19:01:03+03:00",
+"kod": "EGPRO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-18T18:56:43+03:00"
 }
 },
-"guncelleme": "2026-12-18T18:51:09+03:00",
+"guncelleme": "2026-12-18T19:01:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
