@@ -6209,9 +6209,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-18T23:40:36+03:00"
+},
+"1713972": {
+"gorulme": "2026-12-19T22:21:08+03:00",
+"kod": "YYLGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-19T22:17:11+03:00"
 }
 },
-"guncelleme": "2026-12-18T23:41:11+03:00",
+"guncelleme": "2026-12-19T22:21:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
