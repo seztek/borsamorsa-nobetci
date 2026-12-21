@@ -6454,9 +6454,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-21T19:49:44+03:00"
+},
+"1714594": {
+"gorulme": "2026-12-21T20:01:09+03:00",
+"kod": "ATSYH",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-21T19:58:36+03:00"
 }
 },
-"guncelleme": "2026-12-21T19:51:09+03:00",
+"guncelleme": "2026-12-21T20:01:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
