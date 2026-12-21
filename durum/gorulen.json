@@ -6461,9 +6461,23 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-12-21T19:58:36+03:00"
+},
+"1714596": {
+"gorulme": "2026-12-21T20:10:21+03:00",
+"kod": "METEN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-21T20:01:29+03:00"
+},
+"1714599": {
+"gorulme": "2026-12-21T20:10:21+03:00",
+"kod": "MCARD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-21T20:05:24+03:00"
 }
 },
-"guncelleme": "2026-12-21T20:01:09+03:00",
+"guncelleme": "2026-12-21T20:10:21+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
