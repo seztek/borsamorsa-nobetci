@@ -6496,9 +6496,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-21T20:43:05+03:00"
+},
+"1714609": {
+"gorulme": "2026-12-21T21:11:09+03:00",
+"kod": "KAYSE",
+"konu": "Finansal Rapor",
+"tur": "bilanco",
+"yayin": "2026-12-21T21:10:16+03:00"
 }
 },
-"guncelleme": "2026-12-21T20:51:23+03:00",
+"guncelleme": "2026-12-21T21:11:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
