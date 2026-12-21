@@ -6447,9 +6447,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-21T19:37:00+03:00"
+},
+"1714589": {
+"gorulme": "2026-12-21T19:51:09+03:00",
+"kod": "DOFER",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-21T19:49:44+03:00"
 }
 },
-"guncelleme": "2026-12-21T19:41:09+03:00",
+"guncelleme": "2026-12-21T19:51:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
