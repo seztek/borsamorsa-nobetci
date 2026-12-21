@@ -6244,9 +6244,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-21T09:24:28+03:00"
+},
+"1714019": {
+"gorulme": "2026-12-21T10:01:10+03:00",
+"kod": "KBORU",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-21T09:59:45+03:00"
 }
 },
-"guncelleme": "2026-12-21T09:31:07+03:00",
+"guncelleme": "2026-12-21T10:01:10+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
