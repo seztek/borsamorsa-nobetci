@@ -6300,9 +6300,58 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-21T18:01:30+03:00"
+},
+"1714519": {
+"gorulme": "2026-12-21T18:21:20+03:00",
+"kod": "BVSAN",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-21T18:12:06+03:00"
+},
+"1714524": {
+"gorulme": "2026-12-21T18:21:20+03:00",
+"kod": "SANKO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-21T18:14:22+03:00"
+},
+"1714526": {
+"gorulme": "2026-12-21T18:21:20+03:00",
+"kod": "TUKAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-21T18:14:50+03:00"
+},
+"1714529": {
+"gorulme": "2026-12-21T18:21:20+03:00",
+"kod": "BASGZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-21T18:15:05+03:00"
+},
+"1714532": {
+"gorulme": "2026-12-21T18:21:20+03:00",
+"kod": "OFSYM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-21T18:15:18+03:00"
+},
+"1714541": {
+"gorulme": "2026-12-21T18:21:20+03:00",
+"kod": "BNTAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-21T18:19:57+03:00"
+},
+"1714542": {
+"gorulme": "2026-12-21T18:21:20+03:00",
+"kod": "ARSAN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-21T18:21:18+03:00"
 }
 },
-"guncelleme": "2026-12-21T18:11:17+03:00",
+"guncelleme": "2026-12-21T18:21:20+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
