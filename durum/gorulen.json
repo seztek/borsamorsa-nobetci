@@ -6517,9 +6517,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-22T08:26:13+03:00"
+},
+"1714642": {
+"gorulme": "2026-12-22T09:21:07+03:00",
+"kod": "ARDYZ",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-22T09:19:49+03:00"
 }
 },
-"guncelleme": "2026-12-22T08:31:09+03:00",
+"guncelleme": "2026-12-22T09:21:07+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
