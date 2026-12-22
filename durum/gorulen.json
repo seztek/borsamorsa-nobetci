@@ -6867,9 +6867,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-22T20:18:45+03:00"
+},
+"1715441": {
+"gorulme": "2026-12-22T20:31:11+03:00",
+"kod": "AKSGY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T20:24:27+03:00"
 }
 },
-"guncelleme": "2026-12-22T20:21:07+03:00",
+"guncelleme": "2026-12-22T20:31:11+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
