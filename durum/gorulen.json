@@ -6524,9 +6524,16 @@
 "konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-22T09:19:49+03:00"
+},
+"1714925": {
+"gorulme": "2026-12-22T13:31:12+03:00",
+"kod": "TUCLK",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-22T13:22:24+03:00"
 }
 },
-"guncelleme": "2026-12-22T09:21:07+03:00",
+"guncelleme": "2026-12-22T13:31:12+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
