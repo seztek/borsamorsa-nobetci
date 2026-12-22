@@ -6839,9 +6839,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-22T19:35:12+03:00"
+},
+"1715432": {
+"gorulme": "2026-12-22T20:01:10+03:00",
+"kod": "GUBRF",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T19:54:52+03:00"
 }
 },
-"guncelleme": "2026-12-22T19:41:08+03:00",
+"guncelleme": "2026-12-22T20:01:10+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
