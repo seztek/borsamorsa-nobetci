@@ -6531,9 +6531,16 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-22T13:22:24+03:00"
+},
+"1714945": {
+"gorulme": "2026-12-22T13:51:06+03:00",
+"kod": "DOFRB",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T13:45:23+03:00"
 }
 },
-"guncelleme": "2026-12-22T13:31:12+03:00",
+"guncelleme": "2026-12-22T13:51:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
