@@ -6741,9 +6741,65 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-22T18:39:03+03:00"
+},
+"1715376": {
+"gorulme": "2026-12-22T18:51:09+03:00",
+"kod": "ALKA",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-22T18:41:39+03:00"
+},
+"1715377": {
+"gorulme": "2026-12-22T18:51:09+03:00",
+"kod": "OZGYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:41:39+03:00"
+},
+"1715378": {
+"gorulme": "2026-12-22T18:51:09+03:00",
+"kod": "EGEGY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:41:53+03:00"
+},
+"1715379": {
+"gorulme": "2026-12-22T18:51:09+03:00",
+"kod": "BORSK",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-22T18:42:09+03:00"
+},
+"1715382": {
+"gorulme": "2026-12-22T18:51:09+03:00",
+"kod": "TURSG",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:42:40+03:00"
+},
+"1715383": {
+"gorulme": "2026-12-22T18:51:09+03:00",
+"kod": "GLYHO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:42:49+03:00"
+},
+"1715385": {
+"gorulme": "2026-12-22T18:51:09+03:00",
+"kod": "ALKA",
+"konu": "Sermaye Artırımından Elde Edilecek - Edilen Fonun Kullanımına İlişkin Rapor",
+"tur": "sermaye",
+"yayin": "2026-12-22T18:44:27+03:00"
+},
+"1715386": {
+"gorulme": "2026-12-22T18:51:09+03:00",
+"kod": "MCARD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:45:35+03:00"
 }
 },
-"guncelleme": "2026-12-22T18:41:09+03:00",
+"guncelleme": "2026-12-22T18:51:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
