@@ -6622,9 +6622,72 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-22T18:18:50+03:00"
+},
+"1715337": {
+"gorulme": "2026-12-22T18:31:10+03:00",
+"kod": "ULUFA",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:21:33+03:00"
+},
+"1715339": {
+"gorulme": "2026-12-22T18:31:10+03:00",
+"kod": "KZGYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:21:52+03:00"
+},
+"1715342": {
+"gorulme": "2026-12-22T18:31:10+03:00",
+"kod": "YYLGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:23:22+03:00"
+},
+"1715345": {
+"gorulme": "2026-12-22T18:31:10+03:00",
+"kod": "ZERGY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:24:29+03:00"
+},
+"1715348": {
+"gorulme": "2026-12-22T18:31:10+03:00",
+"kod": "KPEKS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:29:18+03:00"
+},
+"1715349": {
+"gorulme": "2026-12-22T18:31:10+03:00",
+"kod": "ARSAN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:29:23+03:00"
+},
+"1715351": {
+"gorulme": "2026-12-22T18:31:10+03:00",
+"kod": "ENERY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:30:15+03:00"
+},
+"1715353": {
+"gorulme": "2026-12-22T18:31:10+03:00",
+"kod": "MARBL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:30:31+03:00"
+},
+"1715356": {
+"gorulme": "2026-12-22T18:31:10+03:00",
+"kod": "FADE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:31:01+03:00"
 }
 },
-"guncelleme": "2026-12-22T18:21:08+03:00",
+"guncelleme": "2026-12-22T18:31:10+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
