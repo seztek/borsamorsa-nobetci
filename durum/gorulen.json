@@ -6685,9 +6685,65 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-22T18:31:01+03:00"
+},
+"1715358": {
+"gorulme": "2026-12-22T18:41:09+03:00",
+"kod": "QUICK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:32:16+03:00"
+},
+"1715360": {
+"gorulme": "2026-12-22T18:41:09+03:00",
+"kod": "AHGAZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:32:40+03:00"
+},
+"1715364": {
+"gorulme": "2026-12-22T18:41:09+03:00",
+"kod": "PCILT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:33:17+03:00"
+},
+"1715365": {
+"gorulme": "2026-12-22T18:41:09+03:00",
+"kod": "MAVI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:33:42+03:00"
+},
+"1715367": {
+"gorulme": "2026-12-22T18:41:09+03:00",
+"kod": "VBTYZ",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-22T18:34:23+03:00"
+},
+"1715368": {
+"gorulme": "2026-12-22T18:41:09+03:00",
+"kod": "KRVGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:34:39+03:00"
+},
+"1715373": {
+"gorulme": "2026-12-22T18:41:09+03:00",
+"kod": "LKMNH",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:36:55+03:00"
+},
+"1715374": {
+"gorulme": "2026-12-22T18:41:09+03:00",
+"kod": "TTKOM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T18:39:03+03:00"
 }
 },
-"guncelleme": "2026-12-22T18:31:10+03:00",
+"guncelleme": "2026-12-22T18:41:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
