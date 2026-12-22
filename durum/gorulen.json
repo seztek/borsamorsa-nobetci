@@ -6881,9 +6881,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-22T20:43:36+03:00"
+},
+"1715448": {
+"gorulme": "2026-12-22T21:01:06+03:00",
+"kod": "AYES",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T20:55:34+03:00"
+},
+"1715449": {
+"gorulme": "2026-12-22T21:01:06+03:00",
+"kod": "DOFER",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-22T20:56:42+03:00"
 }
 },
-"guncelleme": "2026-12-22T20:51:07+03:00",
+"guncelleme": "2026-12-22T21:01:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
