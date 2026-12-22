@@ -6811,9 +6811,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-22T19:00:09+03:00"
+},
+"1715414": {
+"gorulme": "2026-12-22T19:11:08+03:00",
+"kod": "COSMO",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-22T19:05:09+03:00"
+},
+"1715415": {
+"gorulme": "2026-12-22T19:11:08+03:00",
+"kod": "COSMO",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-22T19:10:10+03:00"
 }
 },
-"guncelleme": "2026-12-22T19:01:10+03:00",
+"guncelleme": "2026-12-22T19:11:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
