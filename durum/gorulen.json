@@ -7238,9 +7238,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-23T22:29:21+03:00"
+},
+"1716249": {
+"gorulme": "2026-12-23T22:41:07+03:00",
+"kod": "BULGS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-23T22:32:50+03:00"
+},
+"1716250": {
+"gorulme": "2026-12-23T22:41:07+03:00",
+"kod": "BALAT",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-23T22:39:11+03:00"
 }
 },
-"guncelleme": "2026-12-23T22:31:12+03:00",
+"guncelleme": "2026-12-23T22:41:07+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
