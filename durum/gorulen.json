@@ -6958,9 +6958,16 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-23T12:38:59+03:00"
+},
+"1715828": {
+"gorulme": "2026-12-23T15:41:09+03:00",
+"kod": "MAVI",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-23T15:33:44+03:00"
 }
 },
-"guncelleme": "2026-12-23T12:41:09+03:00",
+"guncelleme": "2026-12-23T15:41:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
