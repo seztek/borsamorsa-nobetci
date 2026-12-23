@@ -7217,9 +7217,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-23T20:23:52+03:00"
+},
+"1716242": {
+"gorulme": "2026-12-23T21:51:21+03:00",
+"kod": "BKRGY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-23T21:44:31+03:00"
+},
+"1716243": {
+"gorulme": "2026-12-23T21:51:21+03:00",
+"kod": "DOFER",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-23T21:46:33+03:00"
 }
 },
-"guncelleme": "2026-12-23T20:31:26+03:00",
+"guncelleme": "2026-12-23T21:51:21+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
