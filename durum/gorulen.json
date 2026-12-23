@@ -7077,9 +7077,51 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-23T18:30:16+03:00"
+},
+"1716170": {
+"gorulme": "2026-12-23T18:41:07+03:00",
+"kod": "PRKME",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-23T18:32:26+03:00"
+},
+"1716171": {
+"gorulme": "2026-12-23T18:41:07+03:00",
+"kod": "MAVI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-23T18:32:32+03:00"
+},
+"1716172": {
+"gorulme": "2026-12-23T18:41:07+03:00",
+"kod": "GLYHO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-23T18:35:11+03:00"
+},
+"1716173": {
+"gorulme": "2026-12-23T18:41:07+03:00",
+"kod": "KZGYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-23T18:35:29+03:00"
+},
+"1716178": {
+"gorulme": "2026-12-23T18:41:07+03:00",
+"kod": "RNPOL",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-23T18:37:16+03:00"
+},
+"1716180": {
+"gorulme": "2026-12-23T18:41:07+03:00",
+"kod": "PCILT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-23T18:38:07+03:00"
 }
 },
-"guncelleme": "2026-12-23T18:31:10+03:00",
+"guncelleme": "2026-12-23T18:41:07+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
