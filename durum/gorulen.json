@@ -7154,9 +7154,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-23T19:18:48+03:00"
+},
+"1716204": {
+"gorulme": "2026-12-23T19:31:09+03:00",
+"kod": "EREGL",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-23T19:22:39+03:00"
+},
+"1716205": {
+"gorulme": "2026-12-23T19:31:09+03:00",
+"kod": "AYES",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-23T19:23:59+03:00"
 }
 },
-"guncelleme": "2026-12-23T19:21:08+03:00",
+"guncelleme": "2026-12-23T19:31:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
