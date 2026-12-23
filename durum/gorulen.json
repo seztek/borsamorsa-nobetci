@@ -6951,9 +6951,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-23T09:16:28+03:00"
+},
+"1715714": {
+"gorulme": "2026-12-23T12:41:09+03:00",
+"kod": "OTKAR",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-23T12:38:59+03:00"
 }
 },
-"guncelleme": "2026-12-23T09:21:08+03:00",
+"guncelleme": "2026-12-23T12:41:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
