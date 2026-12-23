@@ -6944,9 +6944,16 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-23T09:10:24+03:00"
+},
+"1715503": {
+"gorulme": "2026-12-23T09:21:08+03:00",
+"kod": "ARDYZ",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-23T09:16:28+03:00"
 }
 },
-"guncelleme": "2026-12-23T09:11:08+03:00",
+"guncelleme": "2026-12-23T09:21:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
