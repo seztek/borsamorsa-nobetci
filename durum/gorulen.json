@@ -7140,9 +7140,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-23T18:59:45+03:00"
+},
+"1716200": {
+"gorulme": "2026-12-23T19:11:09+03:00",
+"kod": "DAGI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-23T19:10:16+03:00"
 }
 },
-"guncelleme": "2026-12-23T19:01:09+03:00",
+"guncelleme": "2026-12-23T19:11:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
