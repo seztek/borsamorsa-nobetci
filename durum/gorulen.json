@@ -7294,9 +7294,16 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-24T09:21:41+03:00"
+},
+"1716440": {
+"gorulme": "2026-12-24T12:01:06+03:00",
+"kod": "BIENY",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-24T11:55:42+03:00"
 }
 },
-"guncelleme": "2026-12-24T09:31:08+03:00",
+"guncelleme": "2026-12-24T12:01:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
