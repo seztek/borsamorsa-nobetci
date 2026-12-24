@@ -7392,9 +7392,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-24T18:30:18+03:00"
+},
+"1716881": {
+"gorulme": "2026-12-24T18:38:21+03:00",
+"kod": "QUICK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-24T18:32:14+03:00"
+},
+"1716885": {
+"gorulme": "2026-12-24T18:38:21+03:00",
+"kod": "KPEKS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-24T18:33:22+03:00"
+},
+"1716886": {
+"gorulme": "2026-12-24T18:38:21+03:00",
+"kod": "ULUFA",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-24T18:35:50+03:00"
 }
 },
-"guncelleme": "2026-12-24T18:31:07+03:00",
+"guncelleme": "2026-12-24T18:38:21+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
