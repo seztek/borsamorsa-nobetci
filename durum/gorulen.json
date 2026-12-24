@@ -7315,9 +7315,16 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-12-24T14:04:43+03:00"
+},
+"1716648": {
+"gorulme": "2026-12-24T16:21:07+03:00",
+"kod": "ZGYO",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-24T16:19:28+03:00"
 }
 },
-"guncelleme": "2026-12-24T14:11:06+03:00",
+"guncelleme": "2026-12-24T16:21:07+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
