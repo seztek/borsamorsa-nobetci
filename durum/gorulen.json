@@ -7553,9 +7553,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-24T23:29:54+03:00"
+},
+"1716940": {
+"gorulme": "2026-12-25T02:01:12+03:00",
+"kod": "ENDAE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-25T01:53:21+03:00"
 }
 },
-"guncelleme": "2026-12-24T23:31:06+03:00",
+"guncelleme": "2026-12-25T02:01:12+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
