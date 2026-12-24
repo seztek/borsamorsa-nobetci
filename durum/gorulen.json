@@ -7322,9 +7322,16 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-12-24T16:19:28+03:00"
+},
+"1716812": {
+"gorulme": "2026-12-24T17:41:08+03:00",
+"kod": "CWENE",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-24T17:40:10+03:00"
 }
 },
-"guncelleme": "2026-12-24T16:21:07+03:00",
+"guncelleme": "2026-12-24T17:41:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
