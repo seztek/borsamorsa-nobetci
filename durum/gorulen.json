@@ -7343,9 +7343,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-24T18:10:13+03:00"
+},
+"1716858": {
+"gorulme": "2026-12-24T18:21:08+03:00",
+"kod": "SANKO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-24T18:14:51+03:00"
+},
+"1716865": {
+"gorulme": "2026-12-24T18:21:08+03:00",
+"kod": "BNTAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-24T18:19:26+03:00"
 }
 },
-"guncelleme": "2026-12-24T18:11:06+03:00",
+"guncelleme": "2026-12-24T18:21:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
