@@ -7476,9 +7476,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-24T19:20:12+03:00"
+},
+"1716911": {
+"gorulme": "2026-12-24T19:31:09+03:00",
+"kod": "PGSUS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-24T19:23:18+03:00"
+},
+"1716913": {
+"gorulme": "2026-12-24T19:31:09+03:00",
+"kod": "SOKE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-24T19:27:44+03:00"
+},
+"1716915": {
+"gorulme": "2026-12-24T19:31:09+03:00",
+"kod": "KRVGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-24T19:28:52+03:00"
 }
 },
-"guncelleme": "2026-12-24T19:21:07+03:00",
+"guncelleme": "2026-12-24T19:31:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
