@@ -7434,9 +7434,37 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-24T18:50:51+03:00"
+},
+"1716899": {
+"gorulme": "2026-12-24T19:01:08+03:00",
+"kod": "ISCTR",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-24T18:51:13+03:00"
+},
+"1716900": {
+"gorulme": "2026-12-24T19:01:08+03:00",
+"kod": "GLYHO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-24T18:51:56+03:00"
+},
+"1716901": {
+"gorulme": "2026-12-24T19:01:08+03:00",
+"kod": "OYAYO",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-24T18:52:41+03:00"
+},
+"1716906": {
+"gorulme": "2026-12-24T19:01:08+03:00",
+"kod": "PCILT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-24T18:59:21+03:00"
 }
 },
-"guncelleme": "2026-12-24T18:51:06+03:00",
+"guncelleme": "2026-12-24T19:01:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
