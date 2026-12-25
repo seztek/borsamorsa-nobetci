@@ -7714,9 +7714,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-25T18:30:57+03:00"
+},
+"1717463": {
+"gorulme": "2026-12-25T18:41:08+03:00",
+"kod": "ISCTR",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-25T18:36:26+03:00"
+},
+"1717465": {
+"gorulme": "2026-12-25T18:41:08+03:00",
+"kod": "QUICK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-25T18:37:35+03:00"
 }
 },
-"guncelleme": "2026-12-25T18:31:08+03:00",
+"guncelleme": "2026-12-25T18:41:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
