@@ -7560,9 +7560,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-25T01:53:21+03:00"
+},
+"1716955": {
+"gorulme": "2026-12-25T09:31:07+03:00",
+"kod": "ARDYZ",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-25T09:21:52+03:00"
+},
+"1716957": {
+"gorulme": "2026-12-25T09:31:07+03:00",
+"kod": "KCAER",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-25T09:25:10+03:00"
 }
 },
-"guncelleme": "2026-12-25T02:01:12+03:00",
+"guncelleme": "2026-12-25T09:31:07+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
