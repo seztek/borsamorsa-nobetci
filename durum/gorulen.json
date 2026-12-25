@@ -7777,9 +7777,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-25T19:34:00+03:00"
+},
+"1717503": {
+"gorulme": "2026-12-25T20:21:05+03:00",
+"kod": "GUBRF",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-25T20:15:11+03:00"
 }
 },
-"guncelleme": "2026-12-25T19:41:06+03:00",
+"guncelleme": "2026-12-25T20:21:05+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
