@@ -7581,9 +7581,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-25T11:04:54+03:00"
+},
+"1717070": {
+"gorulme": "2026-12-25T11:51:06+03:00",
+"kod": "ICUGS",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-25T11:45:47+03:00"
 }
 },
-"guncelleme": "2026-12-25T11:11:16+03:00",
+"guncelleme": "2026-12-25T11:51:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
