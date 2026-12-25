@@ -7602,9 +7602,16 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-25T14:15:16+03:00"
+},
+"1717298": {
+"gorulme": "2026-12-25T15:31:07+03:00",
+"kod": "AVHOL",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-25T15:26:31+03:00"
 }
 },
-"guncelleme": "2026-12-25T14:21:07+03:00",
+"guncelleme": "2026-12-25T15:31:07+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
