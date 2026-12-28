@@ -8106,9 +8106,30 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-28T19:25:43+03:00"
+},
+"1718268": {
+"gorulme": "2026-12-28T19:41:08+03:00",
+"kod": "BKRGY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T19:32:42+03:00"
+},
+"1718269": {
+"gorulme": "2026-12-28T19:41:08+03:00",
+"kod": "PLTUR",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-28T19:35:52+03:00"
+},
+"1718270": {
+"gorulme": "2026-12-28T19:41:08+03:00",
+"kod": "MCARD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T19:37:19+03:00"
 }
 },
-"guncelleme": "2026-12-28T19:31:07+03:00",
+"guncelleme": "2026-12-28T19:41:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
