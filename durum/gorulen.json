@@ -8127,9 +8127,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-28T19:37:19+03:00"
+},
+"1718276": {
+"gorulme": "2026-12-28T20:01:09+03:00",
+"kod": "EKIM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T19:59:37+03:00"
 }
 },
-"guncelleme": "2026-12-28T19:41:08+03:00",
+"guncelleme": "2026-12-28T20:01:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
