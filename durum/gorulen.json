@@ -7882,9 +7882,16 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-28T17:12:57+03:00"
+},
+"1718151": {
+"gorulme": "2026-12-28T17:51:10+03:00",
+"kod": "BORLS",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-28T17:47:23+03:00"
 }
 },
-"guncelleme": "2026-12-28T17:21:07+03:00",
+"guncelleme": "2026-12-28T17:51:10+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
