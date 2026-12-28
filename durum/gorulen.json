@@ -7812,9 +7812,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-25T23:23:47+03:00"
+},
+"1717525": {
+"gorulme": "2026-12-28T08:51:07+03:00",
+"kod": "DGATE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T08:44:42+03:00"
+},
+"1717526": {
+"gorulme": "2026-12-28T08:51:07+03:00",
+"kod": "FORTE",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-28T08:46:29+03:00"
 }
 },
-"guncelleme": "2026-12-25T23:31:06+03:00",
+"guncelleme": "2026-12-28T08:51:07+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
