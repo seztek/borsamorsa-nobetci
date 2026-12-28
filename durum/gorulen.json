@@ -7826,9 +7826,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-28T08:46:29+03:00"
+},
+"1717528": {
+"gorulme": "2026-12-28T09:01:12+03:00",
+"kod": "ASELS",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-28T09:00:14+03:00"
 }
 },
-"guncelleme": "2026-12-28T08:51:07+03:00",
+"guncelleme": "2026-12-28T09:01:12+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
