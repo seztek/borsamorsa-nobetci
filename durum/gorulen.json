@@ -7889,9 +7889,30 @@
 "konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
 "tur": "temettu",
 "yayin": "2026-12-28T17:47:23+03:00"
+},
+"1718186": {
+"gorulme": "2026-12-28T18:11:08+03:00",
+"kod": "OYLUM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:01:16+03:00"
+},
+"1718197": {
+"gorulme": "2026-12-28T18:11:08+03:00",
+"kod": "AGROT",
+"konu": "Sermaye Artırımından Elde Edilecek - Edilen Fonun Kullanımına İlişkin Rapor",
+"tur": "sermaye",
+"yayin": "2026-12-28T18:10:07+03:00"
+},
+"1718199": {
+"gorulme": "2026-12-28T18:11:08+03:00",
+"kod": "BNTAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:10:13+03:00"
 }
 },
-"guncelleme": "2026-12-28T17:51:10+03:00",
+"guncelleme": "2026-12-28T18:11:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
