@@ -8134,9 +8134,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-28T19:59:37+03:00"
+},
+"1718277": {
+"gorulme": "2026-12-28T20:11:21+03:00",
+"kod": "TTKOM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T20:03:44+03:00"
 }
 },
-"guncelleme": "2026-12-28T20:01:09+03:00",
+"guncelleme": "2026-12-28T20:11:21+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
