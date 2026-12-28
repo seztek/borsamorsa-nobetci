@@ -7945,9 +7945,58 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-28T18:19:12+03:00"
+},
+"1718218": {
+"gorulme": "2026-12-28T18:31:06+03:00",
+"kod": "ULUFA",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:21:23+03:00"
+},
+"1718222": {
+"gorulme": "2026-12-28T18:31:06+03:00",
+"kod": "AAGYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:22:50+03:00"
+},
+"1718223": {
+"gorulme": "2026-12-28T18:31:06+03:00",
+"kod": "GLYHO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:22:55+03:00"
+},
+"1718224": {
+"gorulme": "2026-12-28T18:31:06+03:00",
+"kod": "KOCMT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:23:30+03:00"
+},
+"1718226": {
+"gorulme": "2026-12-28T18:31:06+03:00",
+"kod": "PCILT",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:24:18+03:00"
+},
+"1718229": {
+"gorulme": "2026-12-28T18:31:06+03:00",
+"kod": "UNLU",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:30:39+03:00"
+},
+"1718230": {
+"gorulme": "2026-12-28T18:31:06+03:00",
+"kod": "EUYO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:31:04+03:00"
 }
 },
-"guncelleme": "2026-12-28T18:21:08+03:00",
+"guncelleme": "2026-12-28T18:31:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
