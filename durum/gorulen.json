@@ -7994,9 +7994,72 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-28T18:31:04+03:00"
+},
+"1718231": {
+"gorulme": "2026-12-28T18:41:21+03:00",
+"kod": "ALFAS",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-28T18:31:59+03:00"
+},
+"1718232": {
+"gorulme": "2026-12-28T18:41:21+03:00",
+"kod": "AHGAZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:32:01+03:00"
+},
+"1718233": {
+"gorulme": "2026-12-28T18:41:21+03:00",
+"kod": "ENERY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:32:34+03:00"
+},
+"1718234": {
+"gorulme": "2026-12-28T18:41:21+03:00",
+"kod": "QUICK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:32:38+03:00"
+},
+"1718239": {
+"gorulme": "2026-12-28T18:41:21+03:00",
+"kod": "BULGS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:33:29+03:00"
+},
+"1718240": {
+"gorulme": "2026-12-28T18:41:21+03:00",
+"kod": "GEDIK",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:33:42+03:00"
+},
+"1718241": {
+"gorulme": "2026-12-28T18:41:21+03:00",
+"kod": "ISCTR",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:36:13+03:00"
+},
+"1718244": {
+"gorulme": "2026-12-28T18:41:21+03:00",
+"kod": "METEN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:39:06+03:00"
+},
+"1718245": {
+"gorulme": "2026-12-28T18:41:21+03:00",
+"kod": "MAVI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-28T18:39:06+03:00"
 }
 },
-"guncelleme": "2026-12-28T18:31:06+03:00",
+"guncelleme": "2026-12-28T18:41:21+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
