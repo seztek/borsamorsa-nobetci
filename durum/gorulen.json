@@ -8414,9 +8414,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-29T18:59:56+03:00"
+},
+"1718957": {
+"gorulme": "2026-12-29T19:31:08+03:00",
+"kod": "TEHOL",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-29T19:28:42+03:00"
+},
+"1718958": {
+"gorulme": "2026-12-29T19:31:08+03:00",
+"kod": "PGSUS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-29T19:31:01+03:00"
 }
 },
-"guncelleme": "2026-12-29T19:01:06+03:00",
+"guncelleme": "2026-12-29T19:31:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
