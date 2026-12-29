@@ -8379,9 +8379,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-29T18:30:08+03:00"
+},
+"1718937": {
+"gorulme": "2026-12-29T18:41:11+03:00",
+"kod": "AHGAZ",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-29T18:33:45+03:00"
+},
+"1718938": {
+"gorulme": "2026-12-29T18:41:11+03:00",
+"kod": "ENERY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-29T18:34:19+03:00"
 }
 },
-"guncelleme": "2026-12-29T18:31:09+03:00",
+"guncelleme": "2026-12-29T18:41:11+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
