@@ -8204,9 +8204,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-29T08:41:47+03:00"
+},
+"1718313": {
+"gorulme": "2026-12-29T09:01:12+03:00",
+"kod": "ENDAE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-29T08:59:27+03:00"
+},
+"1718315": {
+"gorulme": "2026-12-29T09:01:12+03:00",
+"kod": "ARDYZ",
+"konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-29T09:00:08+03:00"
 }
 },
-"guncelleme": "2026-12-29T08:51:07+03:00",
+"guncelleme": "2026-12-29T09:01:12+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
