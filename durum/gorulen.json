@@ -8260,9 +8260,16 @@
 "konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
 "tur": "sermaye",
 "yayin": "2026-12-29T16:57:51+03:00"
+},
+"1718789": {
+"gorulme": "2026-12-29T17:11:08+03:00",
+"kod": "ATEKS",
+"konu": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+"tur": "temettu",
+"yayin": "2026-12-29T17:01:37+03:00"
 }
 },
-"guncelleme": "2026-12-29T17:01:11+03:00",
+"guncelleme": "2026-12-29T17:11:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
