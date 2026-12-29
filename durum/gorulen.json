@@ -8253,9 +8253,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-29T16:30:47+03:00"
+},
+"1718781": {
+"gorulme": "2026-12-29T17:01:11+03:00",
+"kod": "SEGYO",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-29T16:57:51+03:00"
 }
 },
-"guncelleme": "2026-12-29T16:31:18+03:00",
+"guncelleme": "2026-12-29T17:01:11+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
