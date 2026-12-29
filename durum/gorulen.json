@@ -8274,9 +8274,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-29T17:59:54+03:00"
+},
+"1718872": {
+"gorulme": "2026-12-29T18:11:07+03:00",
+"kod": "OYLUM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-29T18:01:23+03:00"
+},
+"1718873": {
+"gorulme": "2026-12-29T18:11:07+03:00",
+"kod": "DOFRB",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-29T18:03:04+03:00"
 }
 },
-"guncelleme": "2026-12-29T18:01:06+03:00",
+"guncelleme": "2026-12-29T18:11:07+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
