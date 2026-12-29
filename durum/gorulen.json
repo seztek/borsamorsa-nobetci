@@ -8225,9 +8225,23 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-29T09:10:30+03:00"
+},
+"1718591": {
+"gorulme": "2026-12-29T14:31:09+03:00",
+"kod": "ARMGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-29T14:23:01+03:00"
+},
+"1718597": {
+"gorulme": "2026-12-29T14:31:09+03:00",
+"kod": "ULAS",
+"konu": "Sermaye Artırımından Elde Edilecek - Edilen Fonun Kullanımına İlişkin Rapor",
+"tur": "sermaye",
+"yayin": "2026-12-29T14:26:47+03:00"
 }
 },
-"guncelleme": "2026-12-29T09:11:08+03:00",
+"guncelleme": "2026-12-29T14:31:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
