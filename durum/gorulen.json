@@ -8449,9 +8449,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-29T20:01:15+03:00"
+},
+"1718983": {
+"gorulme": "2026-12-29T21:01:09+03:00",
+"kod": "ALTNY",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-29T21:00:05+03:00"
 }
 },
-"guncelleme": "2026-12-29T20:01:20+03:00",
+"guncelleme": "2026-12-29T21:01:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
