@@ -8505,9 +8505,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-30T08:28:58+03:00"
+},
+"1719019": {
+"gorulme": "2026-12-30T09:11:08+03:00",
+"kod": "ASELS",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-30T09:01:27+03:00"
+},
+"1719024": {
+"gorulme": "2026-12-30T09:11:08+03:00",
+"kod": "ENDAE",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-30T09:06:31+03:00"
 }
 },
-"guncelleme": "2026-12-30T08:31:09+03:00",
+"guncelleme": "2026-12-30T09:11:08+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
