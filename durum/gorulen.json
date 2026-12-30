@@ -8568,9 +8568,44 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-30T18:10:35+03:00"
+},
+"1719623": {
+"gorulme": "2026-12-30T18:21:07+03:00",
+"kod": "OSMEN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-30T18:16:10+03:00"
+},
+"1719641": {
+"gorulme": "2026-12-30T18:21:07+03:00",
+"kod": "ALBTN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-30T18:18:43+03:00"
+},
+"1719650": {
+"gorulme": "2026-12-30T18:21:07+03:00",
+"kod": "KAREL",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-30T18:20:15+03:00"
+},
+"1719653": {
+"gorulme": "2026-12-30T18:21:07+03:00",
+"kod": "KAREL",
+"konu": "Sermaye Artırımından Elde Edilecek - Edilen Fonun Kullanımına İlişkin Rapor",
+"tur": "sermaye",
+"yayin": "2026-12-30T18:20:24+03:00"
+},
+"1719655": {
+"gorulme": "2026-12-30T18:21:07+03:00",
+"kod": "TUKAS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-30T18:21:03+03:00"
 }
 },
-"guncelleme": "2026-12-30T18:11:09+03:00",
+"guncelleme": "2026-12-30T18:21:07+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
