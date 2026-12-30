@@ -8533,9 +8533,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-30T12:13:40+03:00"
+},
+"1719257": {
+"gorulme": "2026-12-30T13:21:06+03:00",
+"kod": "MAVI",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-30T13:21:07+03:00"
 }
 },
-"guncelleme": "2026-12-30T12:21:07+03:00",
+"guncelleme": "2026-12-30T13:21:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
