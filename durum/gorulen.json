@@ -8519,9 +8519,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-30T09:06:31+03:00"
+},
+"1719082": {
+"gorulme": "2026-12-30T10:11:09+03:00",
+"kod": "EUPWR",
+"konu": "Yeni İş İlişkisi",
+"tur": "yeni_is",
+"yayin": "2026-12-30T10:04:49+03:00"
 }
 },
-"guncelleme": "2026-12-30T09:11:08+03:00",
+"guncelleme": "2026-12-30T10:11:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
