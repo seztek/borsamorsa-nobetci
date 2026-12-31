@@ -8806,9 +8806,23 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-31T18:10:02+03:00"
+},
+"1720390": {
+"gorulme": "2026-12-31T18:21:06+03:00",
+"kod": "KRVGD",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-31T18:15:41+03:00"
+},
+"1720397": {
+"gorulme": "2026-12-31T18:21:06+03:00",
+"kod": "BAHKM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-31T18:17:29+03:00"
 }
 },
-"guncelleme": "2026-12-31T18:11:03+03:00",
+"guncelleme": "2026-12-31T18:21:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
