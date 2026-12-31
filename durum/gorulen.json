@@ -8764,9 +8764,16 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-31T09:02:36+03:00"
+},
+"1719834": {
+"gorulme": "2026-12-31T09:31:09+03:00",
+"kod": "BUCIM",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-31T09:27:25+03:00"
 }
 },
-"guncelleme": "2026-12-31T09:11:20+03:00",
+"guncelleme": "2026-12-31T09:31:09+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
