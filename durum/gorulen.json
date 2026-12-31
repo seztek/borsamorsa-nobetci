@@ -8932,9 +8932,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-31T20:11:17+03:00"
+},
+"1720522": {
+"gorulme": "2026-12-31T21:21:16+03:00",
+"kod": "KLYPV",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-31T21:14:37+03:00"
 }
 },
-"guncelleme": "2026-12-31T20:21:17+03:00",
+"guncelleme": "2026-12-31T21:21:16+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
