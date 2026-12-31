@@ -8792,9 +8792,23 @@
 "konu": "Yeni İş İlişkisi",
 "tur": "yeni_is",
 "yayin": "2026-12-31T13:39:43+03:00"
+},
+"1720360": {
+"gorulme": "2026-12-31T18:11:03+03:00",
+"kod": "OYLUM",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-31T18:01:57+03:00"
+},
+"1720364": {
+"gorulme": "2026-12-31T18:11:03+03:00",
+"kod": "BLUME",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-31T18:10:02+03:00"
 }
 },
-"guncelleme": "2026-12-31T13:41:24+03:00",
+"guncelleme": "2026-12-31T18:11:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
