@@ -8918,9 +8918,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-31T19:12:31+03:00"
+},
+"1720506": {
+"gorulme": "2026-12-31T19:41:10+03:00",
+"kod": "ZERGY",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-31T19:40:11+03:00"
 }
 },
-"guncelleme": "2026-12-31T19:21:03+03:00",
+"guncelleme": "2026-12-31T19:41:10+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
