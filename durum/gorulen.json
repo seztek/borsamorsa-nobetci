@@ -8855,9 +8855,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-31T18:30:51+03:00"
+},
+"1720451": {
+"gorulme": "2026-12-31T18:41:03+03:00",
+"kod": "GLYHO",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-31T18:40:33+03:00"
 }
 },
-"guncelleme": "2026-12-31T18:31:08+03:00",
+"guncelleme": "2026-12-31T18:41:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
