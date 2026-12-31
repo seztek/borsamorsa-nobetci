@@ -8778,9 +8778,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-31T10:25:09+03:00"
+},
+"1719980": {
+"gorulme": "2026-12-31T12:21:06+03:00",
+"kod": "KUVVA",
+"konu": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+"tur": "sermaye",
+"yayin": "2026-12-31T12:13:31+03:00"
 }
 },
-"guncelleme": "2026-12-31T10:31:06+03:00",
+"guncelleme": "2026-12-31T12:21:06+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
