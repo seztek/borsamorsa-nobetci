@@ -8862,9 +8862,37 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-31T18:40:33+03:00"
+},
+"1720463": {
+"gorulme": "2026-12-31T18:51:03+03:00",
+"kod": "VERTU",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-31T18:46:04+03:00"
+},
+"1720465": {
+"gorulme": "2026-12-31T18:51:03+03:00",
+"kod": "HOROZ",
+"konu": "Sermaye Artırımından Elde Edilecek - Edilen Fonun Kullanımına İlişkin Rapor",
+"tur": "sermaye",
+"yayin": "2026-12-31T18:46:24+03:00"
+},
+"1720466": {
+"gorulme": "2026-12-31T18:51:03+03:00",
+"kod": "VERUS",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-31T18:46:43+03:00"
+},
+"1720467": {
+"gorulme": "2026-12-31T18:51:03+03:00",
+"kod": "MAVI",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2026-12-31T18:47:10+03:00"
 }
 },
-"guncelleme": "2026-12-31T18:41:03+03:00",
+"guncelleme": "2026-12-31T18:51:03+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
