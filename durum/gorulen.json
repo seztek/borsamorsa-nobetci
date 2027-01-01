@@ -8946,9 +8946,16 @@
 "konu": "Payların Geri Alınmasına İlişkin Bildirim",
 "tur": "geri_alim",
 "yayin": "2026-12-31T22:19:42+03:00"
+},
+"1720559": {
+"gorulme": "2027-01-01T21:41:02+03:00",
+"kod": "METEN",
+"konu": "Payların Geri Alınmasına İlişkin Bildirim",
+"tur": "geri_alim",
+"yayin": "2027-01-01T21:37:00+03:00"
 }
 },
-"guncelleme": "2026-12-31T22:21:06+03:00",
+"guncelleme": "2027-01-01T21:41:02+03:00",
 "sayfa_deneme": {},
 "turler": [
 "bilanco",
